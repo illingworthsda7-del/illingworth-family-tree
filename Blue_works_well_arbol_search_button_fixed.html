@@ -1,0 +1,3870 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genealogía Familia Illingworth</title>
+<!-- Versión corregida: Inicio limpio, libro/árbol solo en sus pestañas, drag normal y zoom táctil suave -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:    #1C2B3A;
+  --navy2:   #253547;
+  --perg:    #F0E8D6;
+  --perg2:   #E6D9C0;
+  --bronce:  #B8975A;
+  --bronce2: #D4B87A;
+  --verde:   #4A7A58;
+  --crema:   #F7F3EC;
+  --tinta:   #1A1208;
+  --sepia:   #6B5744;
+  --sepia2:  #A8896E;
+  --sombra:  rgba(28,43,58,0.18);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--crema);color:var(--tinta);font-family:'Lora',serif;min-height:100vh;overflow-x:hidden;}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px;height:6px;}
+::-webkit-scrollbar-track{background:var(--perg);}
+::-webkit-scrollbar-thumb{background:var(--sepia2);border-radius:3px;}
+
+/* ══════════════════════════════════════
+   HEADER
+══════════════════════════════════════ */
+header{
+  background:var(--navy);
+  padding:0 40px;
+  display:flex;align-items:center;justify-content:space-between;
+  border-bottom:3px solid var(--bronce);
+  position:sticky;top:0;z-index:200;
+  height:64px;
+}
+.brand{display:flex;align-items:center;gap:16px;cursor:pointer;}
+.brand-seal{
+  width:42px;height:42px;border-radius:50%;
+  border:2px solid var(--bronce);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:22px;font-weight:900;
+  color:var(--bronce);letter-spacing:-1px;
+  background:rgba(184,151,90,0.1);
+}
+.brand-text{display:flex;flex-direction:column;}
+.brand-eyebrow{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--bronce2);opacity:0.8;}
+.brand-title{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--crema);letter-spacing:0.5px;}
+
+nav{display:flex;gap:4px;}
+.nav-btn{
+  padding:8px 18px;background:transparent;border:none;
+  font-family:'Lora',serif;font-size:12px;letter-spacing:1.5px;
+  text-transform:uppercase;color:rgba(240,232,214,0.6);
+  cursor:pointer;border-radius:2px;transition:all 0.2s;
+  border-bottom:2px solid transparent;
+}
+.nav-btn:hover{color:var(--crema);background:rgba(255,255,255,0.05);}
+.nav-btn.active{color:var(--bronce2);border-bottom-color:var(--bronce);}
+.nav-btn.admin-btn{color:var(--verde);border:1px solid rgba(74,122,88,0.4);margin-left:12px;border-radius:2px;}
+.nav-btn.admin-btn:hover{background:rgba(74,122,88,0.15);}
+.nav-btn.admin-btn.active{color:#7DC48A;border-color:var(--verde);}
+
+/* ══════════════════════════════════════
+   PAGES
+══════════════════════════════════════ */
+.page{display:none!important;}
+.page.active{display:block!important;}
+#page-libro.page.active{display:flex!important;}
+
+/* ══════════════════════════════════════
+   INICIO
+══════════════════════════════════════ */
+#page-inicio{background:var(--crema);}
+
+.hero{
+  background:var(--navy);
+  padding:80px 60px 60px;
+  display:grid;grid-template-columns:1fr 340px;gap:60px;
+  align-items:center;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 80% 50%, rgba(184,151,90,0.08) 0%, transparent 70%);
+}
+.hero-eyebrow{
+  font-size:10px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--bronce);margin-bottom:16px;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:52px;font-weight:900;line-height:1.1;
+  color:var(--crema);margin-bottom:6px;
+}
+.hero h1 em{color:var(--bronce2);font-style:italic;}
+.hero-sub{
+  font-family:'Playfair Display',serif;font-size:18px;
+  color:rgba(240,232,214,0.6);font-style:italic;margin-bottom:28px;
+}
+.hero-intro{
+  font-size:15px;line-height:1.8;color:rgba(240,232,214,0.75);
+  max-width:520px;margin-bottom:32px;
+}
+.hero-stats{display:flex;gap:32px;}
+.hero-stat{display:flex;flex-direction:column;gap:2px;}
+.hero-stat-num{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--bronce2);}
+.hero-stat-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(240,232,214,0.5);}
+
+.hero-seal{
+  display:flex;flex-direction:column;align-items:center;gap:16px;
+  position:relative;z-index:1;
+}
+.seal-circle{
+  width:200px;height:200px;border-radius:50%;
+  border:2px solid var(--bronce);
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(184,151,90,0.08);
+  box-shadow:0 0 0 8px rgba(184,151,90,0.05), 0 0 0 16px rgba(184,151,90,0.03);
+  position:relative;
+}
+.seal-letter{
+  font-family:'Playfair Display',serif;font-size:100px;font-weight:900;
+  color:var(--bronce);opacity:0.6;line-height:1;
+}
+.seal-label{
+  font-size:10px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--bronce2);opacity:0.6;
+}
+
+/* Sección intro */
+.intro-section{padding:64px 60px;}
+.intro-section h2{
+  font-family:'Playfair Display',serif;font-size:30px;font-weight:700;
+  color:var(--navy);margin-bottom:8px;
+}
+.ornamento{color:var(--bronce);letter-spacing:8px;font-size:14px;margin:12px 0 24px;}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:32px;}
+.intro-col{font-size:15px;line-height:1.9;color:var(--sepia);}
+.intro-col p{margin-bottom:16px;}
+.intro-col strong{color:var(--tinta);}
+
+/* Línea de tiempo */
+.timeline-section{
+  background:var(--navy);padding:56px 60px;
+}
+.timeline-section h2{
+  font-family:'Playfair Display',serif;font-size:26px;color:var(--crema);
+  margin-bottom:6px;
+}
+.timeline-section .ornamento{color:var(--bronce);margin-bottom:32px;}
+.timeline{position:relative;padding-left:32px;}
+.timeline::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:rgba(184,151,90,0.3);}
+.tl-item{position:relative;margin-bottom:32px;}
+.tl-dot{
+  position:absolute;left:-28px;top:4px;
+  width:14px;height:14px;border-radius:50%;
+  border:2px solid var(--bronce);background:var(--navy2);
+}
+.tl-year{font-family:'Playfair Display',serif;font-size:13px;color:var(--bronce);font-weight:600;margin-bottom:4px;}
+.tl-text{font-size:14px;color:rgba(240,232,214,0.7);line-height:1.7;}
+
+/* Quick access cards */
+.cards-section{padding:48px 60px;}
+.cards-section h2{font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);margin-bottom:24px;}
+.quick-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.quick-card{
+  background:white;border:1px solid var(--perg2);
+  padding:28px;cursor:pointer;transition:all 0.2s;
+  border-top:3px solid var(--bronce);
+  box-shadow:0 2px 12px var(--sombra);
+}
+.quick-card:hover{transform:translateY(-3px);box-shadow:0 6px 24px var(--sombra);}
+.qc-icon{font-size:32px;margin-bottom:12px;}
+.qc-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:600;color:var(--navy);margin-bottom:6px;}
+.qc-desc{font-size:13px;color:var(--sepia);line-height:1.6;}
+
+/* ══════════════════════════════════════
+   FICHAS
+══════════════════════════════════════ */
+.fichas-toolbar{
+  padding:16px 40px;background:white;
+  border-bottom:1px solid var(--perg2);
+  display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+}
+.search-inp{
+  flex:1;min-width:200px;
+  padding:9px 14px;border:1.5px solid var(--perg2);
+  font-family:'Lora',serif;font-size:13px;color:var(--tinta);
+  outline:none;background:var(--crema);
+}
+.search-inp:focus{border-color:var(--bronce);}
+.search-inp::placeholder{color:var(--sepia2);}
+select.filter-sel{
+  padding:9px 12px;border:1.5px solid var(--perg2);
+  font-family:'Lora',serif;font-size:13px;color:var(--tinta);
+  background:var(--crema);cursor:pointer;outline:none;
+}
+.count-badge{
+  font-size:11px;color:var(--sepia2);
+  letter-spacing:1px;white-space:nowrap;
+}
+
+.fichas-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:24px;padding:32px 40px;
+}
+
+/* FICHA CARD */
+.ficha-card{
+  background:white;border:1px solid var(--perg2);
+  box-shadow:1px 3px 12px var(--sombra);
+  cursor:pointer;transition:all 0.2s;
+  position:relative;overflow:hidden;
+}
+.ficha-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--bronce),var(--bronce2),var(--bronce));}
+.ficha-card:hover{transform:translateY(-3px);box-shadow:3px 8px 24px var(--sombra);}
+
+.fc-header{
+  background:var(--perg);padding:18px 20px 14px;
+  border-bottom:1px solid var(--perg2);
+  display:flex;gap:14px;align-items:center;
+}
+.fc-avatar{
+  width:56px;height:56px;border-radius:50%;
+  border:2px solid var(--bronce);
+  background:var(--perg2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;flex-shrink:0;overflow:hidden;
+}
+.fc-avatar img{width:100%;height:100%;object-fit:cover;}
+.fc-num{position:absolute;top:10px;right:12px;font-size:10px;color:var(--sepia2);letter-spacing:1px;}
+.fc-nombre{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;line-height:1.25;color:var(--navy);}
+.fc-gen{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-top:3px;}
+
+.fc-body{padding:14px 20px;}
+.fc-dato{display:flex;gap:8px;margin-bottom:7px;font-size:12.5px;}
+.fc-lbl{color:var(--sepia2);font-size:10px;text-transform:uppercase;letter-spacing:1px;min-width:56px;padding-top:1px;}
+.fc-val{color:var(--tinta);flex:1;}
+
+.fc-footer{
+  padding:10px 20px;border-top:1px solid var(--perg);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.btn-sm{
+  font-size:10px;letter-spacing:1.5px;text-transform:uppercase;
+  padding:5px 14px;border-radius:1px;cursor:pointer;
+  font-family:'Lora',serif;transition:all 0.15s;
+  border:1px solid var(--bronce);color:var(--bronce);background:transparent;
+}
+.btn-sm:hover{background:var(--bronce);color:white;}
+
+/* pagination */
+.pag-bar{
+  display:flex;justify-content:center;gap:6px;
+  padding:20px;border-top:1px solid var(--perg2);background:white;
+}
+.pag-btn{
+  padding:6px 14px;border:1px solid var(--perg2);background:white;
+  font-family:'Lora',serif;font-size:13px;cursor:pointer;color:var(--tinta);transition:all 0.15s;
+}
+.pag-btn.active{background:var(--navy);color:white;border-color:var(--navy);}
+.pag-btn:hover:not(.active){border-color:var(--bronce);}
+
+/* ══════════════════════════════════════
+   MODAL DETALLE
+══════════════════════════════════════ */
+.modal-overlay{
+  display:none;position:fixed;inset:0;
+  background:rgba(28,43,58,0.8);z-index:1000;
+  align-items:center;justify-content:center;
+  padding:16px;backdrop-filter:blur(3px);
+}
+.modal-overlay.open{display:flex;}
+
+.modal{
+  background:var(--crema);
+  max-width:1000px;width:100%;max-height:94vh;
+  overflow-y:auto;
+  border-top:4px solid var(--bronce);
+  box-shadow:0 24px 80px rgba(0,0,0,0.45);
+  position:relative;
+  display:flex;flex-direction:column;
+}
+
+/* Modal nav arrows */
+.modal-nav{
+  position:absolute;top:50%;transform:translateY(-50%);
+  background:var(--navy);border:none;color:var(--bronce2);
+  width:38px;height:38px;font-size:20px;
+  cursor:pointer;z-index:10;transition:all 0.15s;
+  display:flex;align-items:center;justify-content:center;
+}
+.modal-nav:hover{background:var(--bronce);color:white;}
+.modal-nav-prev{left:-19px;}
+.modal-nav-next{right:-19px;}
+.modal-close-btn{
+  position:absolute;top:14px;right:14px;z-index:10;
+  background:transparent;border:1.5px solid var(--sepia2);
+  width:32px;height:32px;border-radius:50%;
+  font-size:16px;cursor:pointer;color:var(--sepia);
+  display:flex;align-items:center;justify-content:center;transition:all 0.15s;
+}
+.modal-close-btn:hover{border-color:var(--navy);color:var(--navy);}
+
+.modal-hdr{
+  background:var(--perg);
+  border-bottom:1px solid var(--perg2);
+  padding:28px 36px 24px;
+  display:flex;gap:24px;align-items:flex-start;
+}
+.modal-avatar{
+  width:100px;height:100px;border-radius:50%;
+  border:3px solid var(--bronce);
+  background:var(--perg2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:44px;flex-shrink:0;overflow:hidden;cursor:zoom-in;
+  transition:transform 0.2s;
+}
+.modal-avatar:hover{transform:scale(1.06);}
+.modal-avatar img{width:100%;height:100%;object-fit:cover;}
+
+.modal-hdr-info{flex:1;}
+.modal-hdr-info h2{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.gen-badge{
+  display:inline-block;font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  border:1px solid currentColor;padding:3px 12px;margin-bottom:14px;
+}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;}
+.meta-item{display:flex;flex-direction:column;gap:1px;}
+.meta-lbl{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--sepia2);}
+.meta-val{font-size:13px;color:var(--tinta);}
+
+/* Modal tabs */
+.modal-tabs{
+  display:flex;border-bottom:1px solid var(--perg2);
+  background:white;
+}
+.m-tab{
+  padding:12px 22px;font-family:'Lora',serif;font-size:12px;
+  letter-spacing:1px;text-transform:uppercase;cursor:pointer;
+  border:none;background:transparent;color:var(--sepia2);
+  border-bottom:2px solid transparent;margin-bottom:-1px;transition:all 0.15s;
+}
+.m-tab.active{color:var(--navy);border-bottom-color:var(--bronce);}
+.m-tab:hover:not(.active){color:var(--tinta);}
+
+.modal-content{padding:28px 36px;flex:1;}
+.m-panel{display:none;}
+.m-panel.active{display:block;}
+
+/* Documento */
+.zoom-bar{display:flex;gap:8px;align-items:center;margin-bottom:10px;}
+.zoom-btn{
+  width:28px;height:28px;border:1px solid var(--perg2);background:white;
+  font-size:15px;cursor:pointer;color:var(--tinta);
+  display:flex;align-items:center;justify-content:center;transition:all 0.15s;
+}
+.zoom-btn:hover{border-color:var(--bronce);}
+.zoom-pct{font-size:11px;color:var(--sepia2);min-width:36px;text-align:center;}
+.doc-viewer{
+  overflow:auto;border:1px solid var(--perg2);
+  background:var(--perg);max-height:300px;
+  display:flex;align-items:center;justify-content:center;min-height:180px;
+}
+.doc-ph{
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  color:var(--sepia2);padding:40px;cursor:pointer;
+}
+.doc-ph-icon{font-size:40px;opacity:0.5;}
+.doc-ph-name{font-size:11px;letter-spacing:2px;text-transform:uppercase;}
+
+/* Transcripción */
+.font-bar{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.font-lbl{font-size:10px;color:var(--sepia2);letter-spacing:1px;text-transform:uppercase;}
+.f-btn{
+  padding:3px 10px;border:1px solid var(--perg2);background:white;
+  font-family:'Lora',serif;cursor:pointer;color:var(--tinta);transition:all 0.15s;
+}
+.f-btn:hover{border-color:var(--bronce);}
+.transcript-box{
+  font-family:'IM Fell English',serif;font-size:14px;line-height:1.95;
+  color:var(--tinta);background:white;border:1px solid var(--perg2);
+  padding:20px;max-height:280px;overflow-y:auto;transition:font-size 0.15s;
+}
+
+/* Biografía */
+.bio-box{
+  font-size:14px;line-height:1.9;color:var(--tinta);
+  background:white;border:1px solid var(--perg2);
+  padding:20px;max-height:320px;overflow-y:auto;
+}
+.bio-box p{margin-bottom:14px;}
+
+/* Datos curiosos */
+.curiosos-box{
+  background:var(--perg);border:1px solid var(--perg2);border-left:4px solid var(--bronce);
+  padding:20px;font-size:14px;line-height:1.8;color:var(--sepia);
+}
+
+/* Relaciones */
+.rels-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.rel-group h4{
+  font-family:'Playfair Display',serif;font-size:13px;font-weight:600;
+  color:var(--navy);margin-bottom:10px;
+  border-bottom:1px solid var(--perg2);padding-bottom:6px;
+}
+.rel-chip{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 12px;background:white;border:1px solid var(--perg2);
+  font-size:12px;color:var(--tinta);cursor:pointer;
+  margin:4px 4px 4px 0;transition:all 0.15s;
+}
+.rel-chip:hover{border-color:var(--bronce);color:var(--navy);}
+
+/* ══════════════════════════════════════
+   ÁRBOL
+══════════════════════════════════════ */
+#page-arbol{padding:32px 24px;}
+.arbol-hdr{text-align:center;margin-bottom:32px;}
+.arbol-hdr h2{font-family:'Playfair Display',serif;font-size:28px;color:var(--navy);}
+.arbol-hdr p{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--sepia2);margin-top:6px;}
+.arbol-wrap{overflow-x:auto;padding:10px 0;}
+#arbol-svg{display:block;margin:0 auto;}
+.arbol-leyenda{display:flex;gap:24px;justify-content:center;margin-top:24px;flex-wrap:wrap;}
+.ley-item{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--sepia);letter-spacing:1px;text-transform:uppercase;}
+.ley-dot{width:12px;height:12px;border-radius:50%;}
+
+/* ══════════════════════════════════════
+   ADMIN PANEL
+══════════════════════════════════════ */
+#page-admin{padding:32px 40px;}
+.admin-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;}
+.admin-hdr h2{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);}
+.admin-actions{display:flex;gap:10px;}
+.btn-primary{
+  padding:9px 20px;background:var(--navy);color:var(--crema);
+  border:none;font-family:'Lora',serif;font-size:12px;letter-spacing:1px;
+  text-transform:uppercase;cursor:pointer;transition:all 0.15s;
+}
+.btn-primary:hover{background:var(--navy2);}
+.btn-secondary{
+  padding:9px 20px;background:transparent;color:var(--sepia);
+  border:1px solid var(--perg2);font-family:'Lora',serif;font-size:12px;
+  letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:all 0.15s;
+}
+.btn-secondary:hover{border-color:var(--bronce);color:var(--tinta);}
+.btn-danger{
+  padding:9px 20px;background:transparent;color:#c0392b;
+  border:1px solid #c0392b;font-family:'Lora',serif;font-size:12px;
+  letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:all 0.15s;
+}
+.btn-danger:hover{background:#c0392b;color:white;}
+
+/* Admin list */
+.admin-list{background:white;border:1px solid var(--perg2);}
+.admin-row{
+  display:flex;align-items:center;gap:16px;
+  padding:14px 20px;border-bottom:1px solid var(--perg);
+  transition:background 0.15s;
+}
+.admin-row:last-child{border-bottom:none;}
+.admin-row:hover{background:var(--perg);}
+.admin-row-num{font-size:11px;color:var(--sepia2);min-width:28px;}
+.admin-row-name{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;flex:1;color:var(--navy);}
+.admin-row-gen{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--sepia2);min-width:80px;}
+.admin-row-btns{display:flex;gap:6px;}
+.btn-edit{
+  padding:4px 12px;border:1px solid var(--perg2);background:white;
+  font-size:11px;letter-spacing:1px;text-transform:uppercase;
+  font-family:'Lora',serif;cursor:pointer;color:var(--sepia);transition:all 0.15s;
+}
+.btn-edit:hover{border-color:var(--bronce);color:var(--tinta);}
+.btn-del{
+  padding:4px 12px;border:1px solid #f5c6c6;background:white;
+  font-size:11px;letter-spacing:1px;text-transform:uppercase;
+  font-family:'Lora',serif;cursor:pointer;color:#c0392b;transition:all 0.15s;
+}
+.btn-del:hover{background:#fdf0f0;}
+
+/* FORM MODAL */
+.form-overlay{
+  display:none;position:fixed;inset:0;
+  background:rgba(28,43,58,0.85);z-index:2000;
+  align-items:flex-start;justify-content:center;
+  padding:20px;overflow-y:auto;backdrop-filter:blur(2px);
+}
+.form-overlay.open{display:flex;}
+.form-modal{
+  background:var(--crema);max-width:780px;width:100%;
+  border-top:4px solid var(--verde);
+  box-shadow:0 24px 80px rgba(0,0,0,0.4);
+  margin:auto;
+}
+.form-hdr{
+  background:var(--navy);padding:20px 28px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.form-hdr h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--crema);}
+.form-hdr-close{
+  background:transparent;border:none;color:var(--crema);
+  font-size:22px;cursor:pointer;opacity:0.6;
+}
+.form-hdr-close:hover{opacity:1;}
+.form-body{padding:28px;}
+.form-section-title{
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--bronce);margin:20px 0 12px;
+  border-bottom:1px solid var(--perg2);padding-bottom:6px;
+}
+.form-section-title:first-child{margin-top:0;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:14px;}
+.form-row.full{grid-template-columns:1fr;}
+.form-group{display:flex;flex-direction:column;gap:5px;}
+.form-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--sepia2);}
+.form-input, .form-select, .form-textarea{
+  padding:9px 12px;border:1.5px solid var(--perg2);
+  background:white;font-family:'Lora',serif;font-size:13px;
+  color:var(--tinta);outline:none;width:100%;
+  transition:border-color 0.15s;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus{border-color:var(--bronce);}
+.form-textarea{resize:vertical;min-height:100px;}
+.form-textarea.tall{min-height:140px;}
+.form-hint{font-size:10px;color:var(--sepia2);letter-spacing:0.5px;}
+.form-footer{
+  padding:16px 28px;border-top:1px solid var(--perg2);
+  display:flex;gap:10px;justify-content:flex-end;background:var(--perg);
+}
+
+/* upload zone */
+.upload-zone{
+  border:2px dashed var(--perg2);padding:20px;text-align:center;
+  background:white;cursor:pointer;transition:all 0.15s;
+}
+.upload-zone:hover{border-color:var(--bronce);background:var(--perg);}
+.upload-zone input[type=file]{display:none;}
+.upload-label{font-size:12px;color:var(--sepia2);display:block;cursor:pointer;}
+.upload-preview{
+  display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;
+}
+.upload-thumb{
+  width:60px;height:60px;object-fit:cover;
+  border:1px solid var(--perg2);
+}
+
+/* Toast */
+.toast{
+  position:fixed;bottom:24px;right:24px;z-index:9999;
+  background:var(--navy);color:var(--crema);
+  padding:12px 20px;font-family:'Lora',serif;font-size:13px;
+  border-left:4px solid var(--verde);
+  opacity:0;transform:translateY(10px);transition:all 0.3s;
+  pointer-events:none;
+}
+.toast.show{opacity:1;transform:translateY(0);}
+
+/* Lightbox */
+.lightbox{
+  display:none;position:fixed;inset:0;
+  background:rgba(0,0,0,0.9);z-index:3000;
+  align-items:center;justify-content:center;
+}
+.lightbox.open{display:flex;}
+.lightbox img{max-width:90vw;max-height:90vh;object-fit:contain;border:2px solid var(--bronce);}
+.lb-close{
+  position:absolute;top:20px;right:24px;
+  background:none;border:none;color:white;font-size:32px;cursor:pointer;opacity:0.7;
+}
+.lb-close:hover{opacity:1;}
+
+/* tooltip */
+.tooltip-box{
+  position:fixed;background:var(--navy);color:var(--crema);
+  padding:10px 14px;font-family:'Lora',serif;font-size:12px;
+  pointer-events:none;z-index:500;border:1px solid var(--bronce);
+  display:none;max-width:200px;line-height:1.6;
+}
+.tooltip-box h4{font-family:'Playfair Display',serif;font-size:13px;color:var(--bronce2);margin-bottom:3px;}
+
+/* ══════════════════════════════════════
+   LIBRO / VISOR EMBED
+══════════════════════════════════════ */
+#page-libro{flex-direction:column;min-height:calc(100vh - 64px);}
+
+.libro-toolbar{
+  background:var(--navy);padding:14px 28px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--bronce);
+  position:sticky;top:64px;z-index:150;
+}
+.libro-title-area{display:flex;flex-direction:column;gap:2px;}
+.libro-eyebrow{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--bronce2);opacity:0.7;}
+.libro-heading{font-family:'Playfair Display',serif;font-size:16px;color:var(--crema);font-weight:600;}
+.libro-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+
+.btn-libro-accion{
+  padding:7px 16px;background:transparent;
+  border:1px solid rgba(184,151,90,0.45);color:var(--bronce2);
+  font-family:'Lora',serif;font-size:11px;letter-spacing:1px;
+  text-transform:uppercase;cursor:pointer;transition:all 0.18s;white-space:nowrap;
+}
+.btn-libro-accion:hover{background:rgba(184,151,90,0.18);border-color:var(--bronce);color:var(--crema);}
+.btn-libro-cambiar{color:rgba(240,232,214,0.45);border-color:rgba(240,232,214,0.15);}
+.btn-libro-cambiar:hover{background:rgba(255,255,255,0.06);color:rgba(240,232,214,0.8);}
+
+.libro-nav-btns{display:flex;align-items:center;gap:4px;}
+.btn-libro-nav{
+  padding:6px 14px;background:rgba(184,151,90,0.15);
+  border:1px solid rgba(184,151,90,0.4);color:var(--bronce2);
+  font-family:'Lora',serif;font-size:11px;letter-spacing:1px;
+  cursor:pointer;transition:all 0.15s;white-space:nowrap;
+}
+.btn-libro-nav:hover{background:var(--bronce);color:white;border-color:var(--bronce);}
+.libro-floating-nav{
+  position:absolute;inset:0;pointer-events:none;z-index:20;
+}
+.libro-float-btn{
+  position:absolute;pointer-events:auto;
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(212,184,122,.65);
+  background:rgba(28,43,58,.82);color:var(--bronce2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;cursor:pointer;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+  transition:transform .15s ease, background .15s ease, color .15s ease;
+}
+.libro-float-btn:hover{background:var(--bronce);color:white;transform:translateY(-1px) scale(1.03);}
+.libro-float-left{left:18px;top:50%;transform:translateY(-50%);}
+.libro-float-right{right:18px;top:50%;transform:translateY(-50%);}
+.libro-float-start{left:18px;bottom:18px;font-size:16px;}
+.libro-float-end{right:18px;bottom:18px;font-size:16px;}
+.libro-float-left:hover,.libro-float-right:hover{transform:translateY(-50%) scale(1.03);}
+@media(max-width:768px){
+  .libro-float-btn{width:40px;height:40px;font-size:17px;}
+  .libro-float-left{left:8px;} .libro-float-right{right:8px;}
+  .libro-float-start{left:8px;bottom:8px;} .libro-float-end{right:8px;bottom:8px;}
+}
+
+
+/* Viewer wrap */
+.libro-viewer-wrap{
+  flex:1;background:#111518;
+  display:flex;align-items:center;justify-content:center;
+  padding:40px 24px;min-height:calc(100vh - 130px);
+  position:relative;overflow:hidden;
+}
+
+/* Estado vacío */
+.libro-empty{
+  text-align:center;max-width:520px;padding:20px;
+  display:flex;flex-direction:column;align-items:center;gap:0;
+}
+.libro-empty-ornamento{margin-bottom:20px;opacity:0.5;}
+.libro-empty-title{
+  font-family:'Playfair Display',serif;font-size:24px;font-weight:700;
+  color:var(--perg);margin-bottom:10px;
+}
+.libro-empty-desc{
+  font-size:13px;color:rgba(240,232,214,0.45);line-height:1.8;margin-bottom:24px;
+}
+.libro-empty-btn{
+  padding:12px 28px;background:var(--bronce);color:white;
+  border:none;font-family:'Lora',serif;font-size:13px;letter-spacing:1.5px;
+  text-transform:uppercase;cursor:pointer;transition:all 0.18s;margin-bottom:32px;
+}
+.libro-empty-btn:hover{background:var(--bronce2);color:var(--tinta);}
+.libro-empty-instrucciones{
+  text-align:left;background:rgba(255,255,255,0.04);
+  border:1px solid rgba(184,151,90,0.2);padding:18px 22px;
+  display:flex;flex-direction:column;gap:12px;max-width:400px;
+}
+.libro-instruc-item{
+  display:flex;gap:12px;align-items:flex-start;
+  font-size:12px;color:rgba(240,232,214,0.5);line-height:1.6;
+}
+.libro-instruc-num{
+  min-width:22px;height:22px;border-radius:50%;
+  background:rgba(184,151,90,0.25);border:1px solid rgba(184,151,90,0.4);
+  color:var(--bronce2);font-size:11px;display:flex;align-items:center;
+  justify-content:center;flex-shrink:0;margin-top:1px;
+}
+.libro-instruc-item strong{color:rgba(240,232,214,0.75);}
+.libro-instruc-item code{
+  font-size:10px;background:rgba(0,0,0,0.3);padding:1px 5px;
+  color:var(--bronce2);border-radius:2px;font-family:monospace;
+}
+
+/* Diálogo URL */
+.canva-dialog{
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(17,21,24,0.92);z-index:300;
+  backdrop-filter:blur(4px);
+}
+.canva-dialog-inner{
+  background:#1C2B3A;border:1px solid var(--bronce);
+  padding:32px;max-width:500px;width:90%;
+  box-shadow:0 20px 60px rgba(0,0,0,0.6);
+}
+.canva-dialog-hdr{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-bottom:12px;
+}
+.canva-dialog-hdr h3{
+  font-family:'Playfair Display',serif;font-size:20px;
+  color:var(--crema);font-weight:600;
+}
+.canva-dialog-desc{
+  font-size:12px;color:rgba(240,232,214,0.55);line-height:1.7;margin-bottom:18px;
+}
+.canva-dialog-desc strong{color:var(--bronce2);}
+.canva-dialog-desc code{
+  font-size:11px;background:rgba(0,0,0,0.3);padding:1px 5px;
+  color:var(--bronce2);border-radius:2px;font-family:monospace;
+}
+.canva-url-inp{
+  width:100%;padding:11px 14px;
+  background:rgba(255,255,255,0.06);
+  border:1.5px solid rgba(184,151,90,0.35);color:var(--crema);
+  font-family:'Lora',serif;font-size:13px;outline:none;
+  transition:border-color 0.15s;margin-bottom:18px;
+}
+.canva-url-inp:focus{border-color:var(--bronce);}
+.canva-url-inp::placeholder{color:rgba(240,232,214,0.25);}
+.canva-dialog-footer{display:flex;gap:10px;justify-content:flex-end;}
+.canva-btn-cancel{
+  padding:9px 20px;background:transparent;
+  border:1px solid rgba(240,232,214,0.15);color:rgba(240,232,214,0.45);
+  font-family:'Lora',serif;font-size:12px;cursor:pointer;letter-spacing:1px;transition:all 0.15s;
+}
+.canva-btn-cancel:hover{border-color:rgba(240,232,214,0.3);color:rgba(240,232,214,0.7);}
+.canva-btn-ok{
+  padding:9px 22px;background:var(--bronce);border:none;
+  color:white;font-family:'Lora',serif;font-size:12px;
+  cursor:pointer;letter-spacing:1px;transition:all 0.15s;text-transform:uppercase;
+}
+.canva-btn-ok:hover{background:var(--bronce2);color:var(--tinta);}
+
+/* Marco libro con efecto flip-book */
+.libro-flip-wrap{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;padding:24px 16px 32px;
+  position:relative;
+  box-sizing:border-box;
+}
+/* Contenedor con ratio exacto de Canva: padding-top 77.2727% = alto/ancho */
+.libro-canva-outer{
+  position:relative;
+  width:100%;
+  max-width:1200px;
+  padding-top:min(77.2727%, 820px);  /* ratio Canva */
+  box-shadow:
+    0 8px 40px rgba(0,0,0,0.55),
+    0 2px 12px rgba(0,0,0,0.3);
+  border-radius:6px;
+  overflow:hidden;
+  animation: libroEntrada 0.5s cubic-bezier(0.22,1,0.36,1) both;
+}
+@keyframes libroEntrada{
+  from{opacity:0;transform:scale(0.97) translateY(8px);}
+  to{opacity:1;transform:scale(1) translateY(0);}
+}
+.libro-canva-inner{
+  position:absolute;
+  top:0;left:0;width:100%;height:100%;
+  background:white;
+}
+.libro-canva-inner iframe{
+  position:absolute;
+  top:0;left:0;
+  width:100%;height:100%;
+  border:none;padding:0;margin:0;
+  display:block;
+}
+/* Esquina doblada decorativa */
+.libro-esquina{
+  position:absolute;bottom:0;right:0;width:0;height:0;
+  border-style:solid;border-width:0 0 28px 28px;
+  border-color:transparent transparent #ddd transparent;
+  filter:drop-shadow(-2px -2px 4px rgba(0,0,0,0.2));
+  z-index:5;pointer-events:none;
+}
+.libro-esquina::after{
+  content:'';position:absolute;bottom:-26px;right:-1px;
+  width:0;height:0;border-style:solid;
+  border-width:0 0 26px 26px;
+  border-color:transparent transparent rgba(0,0,0,0.15) transparent;
+}
+
+/* ══════════════════════════════════════
+   IMPRIMIR FICHA
+══════════════════════════════════════ */
+.btn-print{
+  padding:6px 14px;background:transparent;
+  border:1px solid var(--perg2);color:var(--sepia);
+  font-family:'Lora',serif;font-size:11px;letter-spacing:1px;
+  text-transform:uppercase;cursor:pointer;transition:all 0.15s;
+}
+.btn-print:hover{border-color:var(--navy);color:var(--navy);background:var(--perg);}
+
+@media print{
+  body > *:not(#print-area){display:none!important;}
+  #print-area{display:block!important;}
+  @page{size:A4;margin:18mm;}
+}
+#print-area{display:none;}
+
+.print-ficha{font-family:'Lora',serif;color:#1A1208;max-width:700px;margin:0 auto;}
+.print-header{
+  border-bottom:3px solid #B8975A;padding-bottom:16px;margin-bottom:20px;
+  display:flex;gap:20px;align-items:flex-start;
+}
+.print-avatar-wrap{flex-shrink:0;}
+.print-avatar{
+  width:100px;height:100px;border-radius:50%;border:2px solid #B8975A;
+  object-fit:cover;display:block;background:#F0E8D6;
+}
+.print-avatar-ph{
+  width:100px;height:100px;border-radius:50%;border:2px solid #B8975A;
+  background:#F0E8D6;display:flex;align-items:center;justify-content:center;font-size:44px;
+}
+.print-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#1C2B3A;margin-bottom:4px;}
+.print-gen{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#B8975A;margin-bottom:12px;}
+.print-meta{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px;}
+.print-meta-item{display:flex;flex-direction:column;}
+.print-meta-lbl{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#A8896E;}
+.print-meta-val{font-size:12px;color:#1A1208;}
+.print-section{margin-bottom:18px;}
+.print-section-title{
+  font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#B8975A;
+  border-bottom:1px solid #E6D9C0;padding-bottom:4px;margin-bottom:10px;
+}
+.print-text{font-size:12px;line-height:1.8;color:#1A1208;}
+.print-doc-img{max-width:100%;border:1px solid #E6D9C0;margin-top:8px;filter:sepia(15%);}
+.print-footer{
+  margin-top:24px;padding-top:10px;border-top:1px solid #E6D9C0;
+  font-size:9px;color:#A8896E;letter-spacing:1px;text-align:center;
+}
+
+@media(max-width:768px){
+  .libro-toolbar{flex-direction:column;align-items:flex-start;}
+  .libro-actions{gap:6px;}
+  .libro-page-left,.libro-page-right{max-width:45vw;}
+}
+
+
+/* ══════════════════════════════════════
+   REFINAMIENTO ILLINGWORTH — AZUL HISTÓRICO + ESTILO GENEALÓGICO
+══════════════════════════════════════ */
+:root{
+  --navy:#1C2B3A;
+  --navy2:#253547;
+  --navy3:#122030;
+  --gold:#B8975A;
+  --gold2:#D4B87A;
+  --paper:#F7F3EC;
+  --paper2:#F0E8D6;
+  --line:#D8C8AC;
+}
+body{
+  background:
+    radial-gradient(circle at top left, rgba(184,151,90,.14), transparent 36rem),
+    linear-gradient(180deg,#fbf8f1 0%, var(--paper) 45%, #f2eadb 100%);
+}
+header{
+  background:linear-gradient(135deg,var(--navy3),var(--navy) 55%,var(--navy2));
+  box-shadow:0 10px 30px rgba(18,32,48,.18);
+}
+.brand-seal{
+  position:relative;
+  background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.16),rgba(184,151,90,.08) 35%,rgba(18,32,48,.25));
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 4px 18px rgba(0,0,0,.18);
+}
+.brand-seal svg{display:none;}
+.brand-seal::before{
+  content:'I';
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-weight:900;
+  font-size:34px;
+  line-height:1;
+  color:var(--gold2);
+  text-shadow:0 1px 0 #6b5744,0 0 18px rgba(212,184,122,.22);
+  transform:translateY(-1px);
+}
+.brand-seal::after{
+  content:'';position:absolute;inset:6px;border-radius:50%;
+  border:1px solid rgba(212,184,122,.35);
+}
+.seal-circle{
+  background:radial-gradient(circle at 38% 30%,rgba(212,184,122,.18),rgba(184,151,90,.07) 40%,rgba(18,32,48,.08));
+  box-shadow:0 0 0 8px rgba(184,151,90,0.06),0 18px 50px rgba(0,0,0,.18),inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.seal-circle svg{display:none;}
+.seal-circle::before{
+  content:'I';
+  font-family:'Playfair Display',serif;
+  font-size:132px;
+  font-weight:900;
+  font-style:italic;
+  line-height:1;
+  color:var(--gold);
+  text-shadow:0 2px 0 #7b5f30,0 0 35px rgba(212,184,122,.22);
+}
+.hero{
+  background:
+    radial-gradient(ellipse at 82% 44%, rgba(184,151,90,0.15) 0%, transparent 58%),
+    linear-gradient(135deg,var(--navy3),var(--navy) 58%,#28394d);
+}
+.hero h1{letter-spacing:-.8px;}
+.hero-intro{border-left:3px solid rgba(184,151,90,.55);padding-left:18px;}
+.quick-card,.ficha-card,.admin-list,.bio-box,.transcript-box,.curiosos-box{
+  border-radius:12px;
+  box-shadow:0 10px 28px rgba(28,43,58,.10);
+}
+.quick-card{background:linear-gradient(180deg,#fff,#fbf7ef);}
+.quick-card:hover,.ficha-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(28,43,58,.16);}
+.fichas-toolbar{box-shadow:0 8px 20px rgba(28,43,58,.06);position:sticky;top:64px;z-index:120;}
+.search-inp,select.filter-sel,.form-input,.form-select,.form-textarea{
+  border-radius:8px;background:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.6);
+}
+.ficha-card{border:1px solid rgba(216,200,172,.95);overflow:hidden;}
+.ficha-card::before{height:5px;background:linear-gradient(90deg,var(--navy),var(--gold),var(--navy));}
+.fc-header{background:linear-gradient(180deg,#fff8ec,var(--paper2));}
+.fc-avatar,.modal-avatar{background:linear-gradient(135deg,#fff,var(--paper2));box-shadow:0 6px 18px rgba(28,43,58,.12);}
+.fc-nombre{font-size:16.5px;}
+.fc-body{background:#fff;}
+.btn-sm,.btn-primary,.btn-secondary,.btn-danger,.btn-print,.btn-libro-accion{
+  border-radius:999px;
+}
+.modal{border-radius:14px;overflow:hidden;}
+.modal-hdr{background:linear-gradient(135deg,#fff8eb,var(--paper2));}
+.modal-tabs{padding-left:18px;}
+.m-tab{border-radius:10px 10px 0 0;}
+#page-arbol{background:linear-gradient(180deg,#fbf8f1,#f0e8d6);}
+.arbol-wrap{
+  background:rgba(255,255,255,.65);
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 18px 50px rgba(28,43,58,.12);
+  padding:18px;
+}
+.arbol-leyenda{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:16px 18px;
+  box-shadow:0 10px 28px rgba(28,43,58,.08);
+}
+.ley-item{background:#fbf8f1;border:1px solid #eadfcf;border-radius:999px;padding:7px 12px;}
+
+/* ── Árbol genealógico con apariencia tipo Ancestry ── */
+.ancestry-tree-hdr{
+  max-width:920px;margin:0 auto 18px;text-align:center;
+}
+.arbol-kicker{
+  display:inline-block;margin-bottom:8px;padding:5px 14px;border-radius:999px;
+  background:rgba(184,151,90,.12);border:1px solid rgba(184,151,90,.28);
+  color:var(--bronce);font-size:10px;letter-spacing:2.4px;text-transform:uppercase;
+}
+.arbol-tools{
+  width:min(1100px,calc(100% - 40px));margin:0 auto 14px;
+  display:flex;gap:8px;justify-content:center;flex-wrap:wrap;
+}
+.arbol-tools button{
+  border:1px solid rgba(184,151,90,.35);background:#fff;color:var(--navy);
+  border-radius:999px;padding:8px 14px;font-family:'Lora',serif;font-size:12px;
+  cursor:pointer;box-shadow:0 4px 12px rgba(28,43,58,.07);transition:all .16s ease;
+}
+.arbol-tools button:hover{background:var(--navy);color:var(--crema);border-color:var(--navy);transform:translateY(-1px);}
+.ancestry-tree-wrap{
+  width:min(1280px,calc(100% - 36px));margin:0 auto;
+  background:
+    radial-gradient(circle at 20% 18%,rgba(184,151,90,.08),transparent 24rem),
+    linear-gradient(180deg,#fffdf8,#f7f1e7);
+  border:1px solid rgba(216,200,172,.95);
+  border-radius:22px;box-shadow:0 22px 65px rgba(28,43,58,.15);
+  padding:18px;overflow:auto;
+}
+.ancestry-tree-wrap svg{
+  cursor:grab;
+  touch-action:none;
+  user-select:none;
+  background-image:
+    linear-gradient(rgba(28,43,58,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(28,43,58,.035) 1px,transparent 1px);
+  background-size:42px 42px;
+  border-radius:16px;
+}
+.ancestry-tree-wrap svg.dragging{cursor:grabbing;}
+
+.arbol-leyenda{max-width:1180px;margin-left:auto;margin-right:auto;}
+
+.libro-toolbar{background:linear-gradient(135deg,var(--navy3),var(--navy));}
+.libro-viewer-wrap{background:radial-gradient(circle at top,rgba(184,151,90,.12),transparent 26rem),#111518;}
+.libro-canva-outer{border:1px solid rgba(184,151,90,.35);}
+@media(max-width:900px){
+  header{height:auto;min-height:64px;padding:10px 18px;gap:12px;flex-wrap:wrap;}
+  nav{overflow-x:auto;width:100%;padding-bottom:3px;}
+  .hero{grid-template-columns:1fr;padding:60px 28px 42px;}
+  .intro-grid,.quick-cards,.rels-grid{grid-template-columns:1fr;}
+  .intro-section,.timeline-section,.cards-section{padding-left:28px;padding-right:28px;}
+}
+
+
+
+/* ── Ajustes finales solicitados: árbol más amplio, leyenda discreta y libro limpio ── */
+#page-arbol{
+  padding:16px 14px 10px;
+  min-height:calc(100vh - 64px);
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(180deg,#fbf8f1,#efe5d3);
+}
+.ancestry-tree-hdr{margin:0 auto 8px;max-width:980px;}
+.ancestry-tree-hdr h2{font-size:24px;margin-bottom:2px;}
+.ancestry-tree-hdr p{font-size:11px;margin-top:2px;letter-spacing:1px;}
+.arbol-kicker{padding:3px 10px;font-size:9px;margin-bottom:5px;}
+.arbol-tools{width:100%;margin:0 auto 8px;gap:6px;}
+.arbol-tools button{padding:6px 11px;font-size:11px;box-shadow:none;}
+.ancestry-tree-wrap{
+  width:calc(100vw - 28px);
+  max-width:none;
+  flex:1;
+  min-height:calc(100vh - 245px);
+  margin:0 auto;
+  padding:8px;
+  border-radius:16px;
+  overflow:hidden;
+}
+.ancestry-tree-wrap svg{
+  width:100%;
+  height:100%;
+  min-height:calc(100vh - 265px);
+  min-width:1100px;
+}
+.arbol-leyenda{
+  max-width:100%;
+  margin:8px auto 0;
+  padding:6px 8px;
+  gap:5px 7px;
+  border-radius:10px;
+  box-shadow:none;
+  justify-content:center;
+  background:rgba(255,255,255,.72);
+}
+.ley-item{
+  padding:3px 7px;
+  font-size:9px;
+  letter-spacing:.35px;
+  border-radius:999px;
+  opacity:.82;
+}
+.ley-dot{width:8px;height:8px;}
+.libro-nav-btns,.libro-floating-nav{display:none!important;}
+.btn-modal-edit:hover{background:var(--verde);border-color:var(--verde);color:white;}
+@media(max-width:768px){
+  #page-arbol{padding:10px 8px;}
+  .ancestry-tree-wrap{width:calc(100vw - 16px);min-height:calc(100vh - 230px);}
+  .ancestry-tree-wrap svg{min-height:calc(100vh - 250px);}
+  .arbol-leyenda{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;}
+  .ley-item{white-space:nowrap;}
+  .btn-modal-edit{right:142px!important;}
+}
+
+
+
+/* ── Ajuste: inicio limpio, fichas compactas y movimiento táctil suave ── */
+#page-inicio .timeline-section,
+#page-inicio .cards-section{
+  display:none!important;
+}
+#page-inicio .hero{
+  min-height:360px;
+  padding:62px 60px 46px;
+}
+#page-inicio .hero-intro{
+  max-width:680px;
+  margin-bottom:0;
+}
+#page-inicio .hero-stats{
+  display:none;
+}
+#page-inicio .intro-section{
+  padding:42px 60px 56px;
+  max-width:1120px;
+  margin:0 auto;
+}
+#page-inicio .intro-section h2{
+  font-size:28px;
+}
+#page-inicio .intro-grid{
+  gap:28px;
+  margin-top:20px;
+}
+#page-inicio .intro-col{
+  line-height:1.75;
+  font-size:14px;
+}
+
+/* Fichas más consolidadas: menos separación y tarjetas más uniformes */
+.fichas-toolbar{
+  padding:12px 32px;
+  gap:10px;
+}
+.fichas-grid{
+  grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+  gap:14px;
+  padding:20px 32px 24px;
+}
+.ficha-card{
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 8px 22px rgba(28,43,58,.09);
+}
+.fc-header{
+  padding:13px 15px 11px;
+  gap:11px;
+}
+.fc-avatar{
+  width:48px;
+  height:48px;
+  font-size:20px;
+}
+.fc-nombre{
+  font-size:14.5px;
+  line-height:1.2;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.fc-gen{
+  font-size:9px;
+  letter-spacing:1px;
+}
+.fc-body{
+  padding:10px 15px 8px;
+}
+.fc-dato{
+  margin-bottom:5px;
+  font-size:11.8px;
+  line-height:1.35;
+}
+.fc-lbl{
+  min-width:48px;
+  font-size:9px;
+}
+.fc-footer{
+  padding:8px 15px;
+}
+.pag-bar{
+  padding:12px 20px 18px;
+}
+
+/* Modal de ficha individual: estructura más compacta */
+.modal{
+  max-width:920px;
+}
+.modal-hdr{
+  padding:20px 30px 18px;
+  gap:18px;
+}
+.modal-avatar{
+  width:82px;
+  height:82px;
+  font-size:36px;
+}
+.modal-hdr-info h2{
+  font-size:21px;
+  line-height:1.18;
+}
+.gen-badge{
+  margin-bottom:9px;
+}
+.meta-grid{
+  grid-template-columns:repeat(4,minmax(120px,1fr));
+  gap:8px 14px;
+}
+.modal-tabs{
+  overflow-x:auto;
+  padding-left:10px;
+}
+.m-tab{
+  padding:10px 16px;
+  font-size:11px;
+  white-space:nowrap;
+}
+.modal-content{
+  padding:20px 28px 24px;
+}
+.doc-viewer{max-height:250px;min-height:150px;}
+.transcript-box,.bio-box{max-height:250px;padding:16px;line-height:1.75;}
+.rels-grid{gap:14px;}
+
+/* Árbol: espacio visual amplio y controles/leyenda discretos */
+.ancestry-tree-hdr{margin-bottom:6px;}
+.arbol-tools{margin-bottom:6px;}
+.arbol-tools button{padding:5px 10px;font-size:10.5px;}
+.ancestry-tree-wrap{min-height:calc(100vh - 220px);}
+.ancestry-tree-wrap svg{min-height:calc(100vh - 240px);}
+.arbol-leyenda{font-size:9px;transform:scale(.94);transform-origin:center top;margin-top:5px;}
+
+@media(max-width:900px){
+  #page-inicio .hero{padding:46px 28px 34px;}
+  #page-inicio .intro-section{padding:30px 26px 42px;}
+  .fichas-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));padding:16px;gap:12px;}
+  .meta-grid{grid-template-columns:1fr 1fr;}
+  .modal-hdr{padding:18px 20px;}
+  .modal-content{padding:18px 20px;}
+}
+@media(max-width:600px){
+  .fichas-grid{grid-template-columns:1fr;}
+  .meta-grid{grid-template-columns:1fr;}
+  .modal-avatar{width:70px;height:70px;}
+  .modal-hdr{flex-direction:column;align-items:flex-start;}
+}
+
+
+/* Ajustes finales: inicio limpio, árbol más consolidado y táctil más lento */
+#page-inicio .hero{min-height:360px;}
+#page-inicio .intro-section{padding-bottom:56px;}
+#page-arbol .arbol-wrap{min-height:calc(100vh - 210px);}
+#arbol-svg{height:calc(100vh - 230px);min-height:620px;}
+@media(max-width:768px){#arbol-svg{height:70vh;min-height:520px;}}
+
+
+
+/* ── Ajuste final: inicio sin portada/árbol/libro y árbol más compacto ── */
+#page-inicio{
+  background:linear-gradient(180deg,var(--crema),#f1e7d5);
+  min-height:calc(100vh - 64px);
+  padding:0;
+}
+#page-inicio .hero{
+  display:none!important;
+}
+#page-inicio .intro-section{
+  display:block!important;
+  max-width:980px;
+  margin:0 auto;
+  padding:56px 34px 72px!important;
+}
+#page-inicio .intro-section h2{
+  font-size:34px!important;
+  text-align:center;
+}
+#page-inicio .intro-section .ornamento{
+  text-align:center;
+}
+#page-inicio .intro-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:26px!important;
+  margin-top:24px!important;
+}
+#page-inicio .intro-col{
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(216,200,172,.85);
+  border-radius:18px;
+  padding:24px 26px;
+  box-shadow:0 16px 36px rgba(28,43,58,.08);
+}
+#page-inicio .timeline-section,
+#page-inicio .cards-section,
+#page-inicio #page-arbol,
+#page-inicio #page-libro,
+#page-inicio .arbol-wrap,
+#page-inicio .libro-viewer-wrap{
+  display:none!important;
+  height:0!important;
+  min-height:0!important;
+  padding:0!important;
+  margin:0!important;
+}
+.ancestry-tree-wrap svg{
+  cursor:grab!important;
+}
+.ancestry-tree-wrap svg.dragging{
+  cursor:grabbing!important;
+}
+@media(max-width:768px){
+  #page-inicio .intro-grid{grid-template-columns:1fr;}
+  #page-inicio .intro-section{padding:36px 18px 52px!important;}
+  #page-inicio .intro-col{padding:20px 20px;}
+}
+
+
+/* ── Refinamiento solicitado: inicio azul elegante y árbol con alto contraste ── */
+#page-inicio{
+  background:
+    radial-gradient(circle at 18% 8%, rgba(212,184,122,.20), transparent 18rem),
+    radial-gradient(circle at 88% 18%, rgba(184,151,90,.12), transparent 24rem),
+    linear-gradient(135deg, #172433 0%, #1C2B3A 44%, #23364A 100%) !important;
+  min-height:calc(100vh - 64px);
+  color:var(--crema);
+}
+#page-inicio .intro-section{
+  max-width:1060px !important;
+  padding:58px 28px 72px !important;
+  position:relative;
+}
+#page-inicio .intro-section::before{
+  content:'Archivo Histórico Familiar';
+  display:block;
+  width:max-content;
+  max-width:100%;
+  margin:0 auto 14px;
+  padding:7px 18px;
+  border:1px solid rgba(212,184,122,.38);
+  border-radius:999px;
+  color:var(--bronce2);
+  background:rgba(255,255,255,.045);
+  font-size:10px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+#page-inicio .intro-section h2{
+  color:var(--crema) !important;
+  font-size:38px !important;
+  letter-spacing:.3px;
+  text-shadow:0 3px 22px rgba(0,0,0,.25);
+}
+#page-inicio .intro-section .ornamento{
+  color:var(--bronce2) !important;
+  opacity:.9;
+}
+#page-inicio .intro-grid{
+  gap:22px !important;
+}
+#page-inicio .intro-col{
+  background:linear-gradient(180deg, rgba(247,243,236,.98), rgba(240,232,214,.95)) !important;
+  color:var(--sepia) !important;
+  border:1px solid rgba(212,184,122,.55) !important;
+  border-top:4px solid var(--bronce) !important;
+  box-shadow:0 24px 60px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.6) !important;
+}
+#page-inicio .intro-col strong{color:var(--navy) !important;}
+#page-inicio .intro-col em{color:var(--navy2);}
+
+#page-arbol{
+  background:
+    radial-gradient(circle at 12% 10%, rgba(212,184,122,.12), transparent 22rem),
+    linear-gradient(180deg,#132030 0%, #1C2B3A 56%, #111923 100%) !important;
+}
+#page-arbol .ancestry-tree-hdr h2,
+#page-arbol .arbol-hdr h2{
+  color:var(--crema) !important;
+  text-shadow:0 2px 18px rgba(0,0,0,.25);
+}
+#page-arbol .ancestry-tree-hdr p,
+#page-arbol .arbol-hdr p{
+  color:rgba(240,232,214,.72) !important;
+}
+#page-arbol .arbol-kicker{
+  background:rgba(212,184,122,.14) !important;
+  border-color:rgba(212,184,122,.38) !important;
+  color:var(--bronce2) !important;
+}
+#page-arbol .arbol-tools button{
+  background:rgba(247,243,236,.95) !important;
+  border-color:rgba(212,184,122,.55) !important;
+  color:var(--navy) !important;
+}
+#page-arbol .arbol-tools button:hover{
+  background:var(--bronce) !important;
+  color:white !important;
+}
+.ancestry-tree-wrap{
+  background:
+    radial-gradient(circle at 20% 18%, rgba(212,184,122,.09), transparent 26rem),
+    linear-gradient(180deg,#17283A 0%, #203348 100%) !important;
+  border:1px solid rgba(212,184,122,.42) !important;
+  box-shadow:0 24px 70px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.05) !important;
+}
+.ancestry-tree-wrap svg{
+  background-color:#18283A !important;
+  background-image:
+    linear-gradient(rgba(240,232,214,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(240,232,214,.045) 1px,transparent 1px) !important;
+  background-size:42px 42px !important;
+}
+#page-arbol .arbol-leyenda{
+  background:rgba(16,25,36,.58) !important;
+  border:1px solid rgba(212,184,122,.22) !important;
+}
+#page-arbol .ley-item{
+  background:rgba(247,243,236,.08) !important;
+  border-color:rgba(212,184,122,.22) !important;
+  color:rgba(240,232,214,.72) !important;
+}
+
+
+
+/* ══════════════════════════════════════
+   ÁRBOL ESTILO FAMILY ANCESTRY OSCURO
+══════════════════════════════════════ */
+#page-arbol{
+  padding:0!important;
+  min-height:calc(100vh - 64px);
+  background:#061321!important;
+  color:var(--crema);
+  overflow:hidden;
+}
+.ancestry-app-shell{
+  min-height:calc(100vh - 64px);
+  display:grid;
+  grid-template-columns:320px minmax(640px,1fr) 290px;
+  background:
+    radial-gradient(circle at 50% 16%, rgba(18,96,180,.20), transparent 32rem),
+    linear-gradient(180deg,#061321 0%, #08203a 48%, #051321 100%);
+}
+.tree-side-left{
+  background:linear-gradient(180deg,rgba(10,35,64,.96),rgba(5,22,40,.98));
+  border-right:1px solid rgba(212,184,122,.24);
+  box-shadow:18px 0 55px rgba(0,0,0,.26);
+  padding:28px 30px;
+  overflow:auto;
+}
+.mini-crest{
+  width:64px;height:64px;margin:0 auto 16px;
+  display:flex;align-items:center;justify-content:center;
+  border:1.5px solid var(--bronce);border-radius:12px;
+  color:var(--bronce2);font-family:'Playfair Display',serif;font-weight:900;font-size:42px;
+  background:rgba(184,151,90,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05);
+}
+.side-orn{text-align:center;color:var(--bronce2);letter-spacing:8px;margin:13px 0;opacity:.85;}
+.side-kicker{display:block;text-align:center;color:var(--bronce2);font-size:12px;letter-spacing:5px;text-transform:uppercase;margin-top:12px;}
+.tree-side-left h2{text-align:center;font-family:'Playfair Display',serif;font-size:28px;line-height:1.12;color:var(--crema);font-weight:400;margin:8px 0 4px;}
+.tree-side-left h2 strong{display:block;font-size:38px;letter-spacing:1px;font-weight:900;}
+.tree-side-left h3{font-family:'Playfair Display',serif;color:var(--bronce2);font-size:14px;letter-spacing:2px;text-transform:uppercase;margin:28px 0 12px;}
+.tree-side-left p{font-size:13.5px;line-height:1.75;color:rgba(247,243,236,.78);margin-bottom:14px;}
+.purpose-item{display:flex;gap:12px;margin:14px 0;align-items:flex-start;}
+.purpose-item span{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#0c57af;color:white;flex-shrink:0;box-shadow:0 6px 18px rgba(0,0,0,.25);}
+.purpose-item p{margin:0;font-size:13px;line-height:1.55;}
+.tree-main-stage{position:relative;overflow:hidden;min-width:0;}
+.tree-stage-toolbar{
+  position:absolute;left:26px;top:22px;z-index:20;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:10px;background:rgba(11,28,49,.76);border:1px solid rgba(212,184,122,.22);border-radius:10px;
+  box-shadow:0 12px 38px rgba(0,0,0,.26);backdrop-filter:blur(6px);
+}
+.tree-stage-toolbar button{
+  width:34px;height:34px;border-radius:8px;border:1px solid rgba(240,232,214,.18);
+  background:rgba(255,255,255,.07);color:var(--crema);font-size:17px;cursor:pointer;transition:.16s;
+}
+.tree-stage-toolbar button:hover,.tree-stage-toolbar .active{background:#0d5cc2;border-color:#4895ff;color:white;}
+.tree-toolbar-label{font-size:11px;color:rgba(240,232,214,.7);padding:0 6px;}
+.ancestry-tree-wrap{
+  height:calc(100vh - 64px)!important;min-height:700px!important;
+  background:#061d34!important;border:none!important;box-shadow:none!important;
+  overflow:hidden!important;padding:0!important;margin:0!important;border-radius:0!important;
+}
+.ancestry-tree-wrap svg{
+  width:100%;height:100%;min-width:0!important;display:block;
+  background:#061d34!important;background-image:none!important;touch-action:none;cursor:grab;
+}
+.ancestry-tree-wrap svg.dragging{cursor:grabbing;}
+.gender-legend{
+  position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:15;
+  display:flex;gap:16px;align-items:center;justify-content:center;
+  padding:8px 16px;background:rgba(6,19,33,.72);border:1px solid rgba(240,232,214,.14);border-radius:999px;
+  color:rgba(240,232,214,.70);font-size:12px;backdrop-filter:blur(5px);
+}
+.gender-legend span{display:flex;align-items:center;gap:6px;white-space:nowrap;}
+.gender-legend i{width:12px;height:12px;border-radius:50%;display:inline-block;box-shadow:0 0 0 2px rgba(255,255,255,.12);}
+.legend-male{background:#145db2}.legend-female{background:#c15a84}.legend-unknown{background:#927455}
+.tree-detail-panel{
+  position:relative;background:linear-gradient(180deg,rgba(12,30,52,.88),rgba(7,21,38,.95));
+  border-left:1px solid rgba(212,184,122,.24);box-shadow:-18px 0 55px rgba(0,0,0,.22);
+  padding:24px 18px;overflow:auto;
+}
+.panel-close{position:absolute;top:14px;right:14px;border:none;background:transparent;color:rgba(240,232,214,.8);font-size:25px;cursor:pointer;}
+.detail-card{text-align:left;padding:10px 4px 20px;}
+.detail-head{display:flex;align-items:center;gap:14px;margin-bottom:18px;padding-right:24px;}
+.detail-avatar{width:68px;height:68px;border-radius:50%;background:#155baa;display:flex;align-items:center;justify-content:center;overflow:hidden;color:white;font-size:30px;font-family:'Playfair Display',serif;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.25);}
+.detail-avatar.female{background:#b84e78}.detail-avatar.unknown{background:#8e744f}
+.detail-avatar img{width:100%;height:100%;object-fit:cover;}
+.detail-name{font-family:'Playfair Display',serif;font-size:22px;line-height:1.1;color:white;margin:0;}
+.detail-life{color:rgba(240,232,214,.75);font-size:13px;margin-top:5px;}
+.detail-sex{font-size:20px;margin-left:auto;color:#72aaff;}.detail-sex.female{color:#ff9cc2}.detail-sex.unknown{color:#d4b87a}
+.detail-btn{display:block;width:100%;padding:11px 14px;margin:10px 0;border-radius:8px;border:none;background:#0d63ce;color:white;font-family:'Lora',serif;font-size:13px;cursor:pointer;}
+.detail-btn.secondary{background:transparent;border:1px solid rgba(212,184,122,.45);color:var(--bronce2);}
+.detail-tabs{display:flex;margin:16px 0;border-bottom:1px solid rgba(240,232,214,.14);}
+.detail-tabs span{padding:10px 18px;color:rgba(240,232,214,.55);font-size:13px;}
+.detail-tabs span.active{color:white;border-bottom:2px solid #66a7ff;}
+.detail-row{padding:12px 2px;border-bottom:1px solid rgba(240,232,214,.11);}
+.detail-row label{display:block;color:rgba(240,232,214,.58);font-size:12px;margin-bottom:4px;}
+.detail-row div{color:white;font-size:13.5px;line-height:1.45;}
+.detail-empty{text-align:center;padding:80px 10px 20px;color:rgba(240,232,214,.65);}
+.detail-empty .detail-avatar{margin:0 auto 18px;background:#123f78;}
+.detail-empty h3{font-family:'Playfair Display',serif;color:white;font-size:22px;margin-bottom:8px;}
+@media(max-width:1180px){.ancestry-app-shell{grid-template-columns:260px minmax(520px,1fr)}.tree-detail-panel{display:none}.tree-side-left{padding:24px 22px}.tree-side-left h2 strong{font-size:32px}}
+@media(max-width:820px){.ancestry-app-shell{grid-template-columns:1fr}.tree-side-left{display:none}.ancestry-tree-wrap{height:calc(100vh - 64px)!important}.tree-toolbar-label{display:none}.gender-legend{left:10px;right:10px;transform:none;overflow:auto;justify-content:flex-start}}
+
+
+
+/* AJUSTES: árbol sin columna izquierda, panel derecho ocultable, fondo limpio */
+.ancestry-app-shell{
+  grid-template-columns:minmax(720px,1fr) 320px !important;
+}
+.ancestry-app-shell.detail-hidden{
+  grid-template-columns:minmax(720px,1fr) !important;
+}
+.tree-side-left{display:none !important;}
+.tree-detail-panel.collapsed{display:none !important;}
+.tree-detail-panel{
+  width:320px;
+  border-left:1px solid rgba(130,178,255,.28) !important;
+}
+.ancestry-tree-wrap svg,
+#page-arbol .ancestry-tree-wrap svg{
+  background:#061d34 !important;
+  background-image:none !important;
+}
+.tree-stage-toolbar .panel-toggle-btn{
+  width:auto!important;
+  padding:0 12px!important;
+  font-size:12px!important;
+  letter-spacing:.5px;
+}
+.detail-btn.close-panel-btn{
+  background:transparent;
+  border:1px solid rgba(240,232,214,.20);
+  color:rgba(240,232,214,.78);
+}
+@media(max-width:1180px){
+  .ancestry-app-shell{grid-template-columns:minmax(520px,1fr) 300px !important;}
+  .ancestry-app-shell.detail-hidden{grid-template-columns:1fr !important;}
+  .tree-detail-panel{display:block;width:300px;}
+  .tree-detail-panel.collapsed{display:none!important;}
+}
+@media(max-width:820px){
+  .ancestry-app-shell{grid-template-columns:1fr !important;}
+  .tree-detail-panel{position:absolute;right:10px;top:80px;bottom:10px;width:min(320px,92vw);z-index:30;border-radius:12px;border:1px solid rgba(212,184,122,.24);}
+}
+
+
+/* Corrección: la columna derecha debe poder abrirse al seleccionar una persona */
+#page-arbol .tree-detail-panel:not(.collapsed){display:block;}
+#page-arbol .tree-person-card:focus rect{stroke:#D4B87A;stroke-width:2.2;}
+
+
+
+/* Corrección visual: Fichas y Administración también con fondo azul elegante */
+#page-fichas,
+#page-admin{
+  background:radial-gradient(circle at top left, rgba(16,75,140,.32), transparent 38%), linear-gradient(180deg,#061d34 0%,#08213d 58%,#061726 100%) !important;
+  min-height:calc(100vh - 64px);
+  color:var(--crema);
+}
+#page-fichas .fichas-toolbar{
+  background:rgba(7,25,45,.92) !important;
+  border-bottom:1px solid rgba(212,184,122,.24) !important;
+  box-shadow:0 10px 28px rgba(0,0,0,.22);
+}
+#page-fichas .search-inp,
+#page-fichas .filter-sel{
+  background:rgba(255,255,255,.92) !important;
+}
+#page-fichas .count-badge{color:rgba(240,232,214,.75) !important;}
+#page-fichas .pag-bar{
+  background:rgba(7,25,45,.92) !important;
+  border-top:1px solid rgba(212,184,122,.20) !important;
+}
+#page-admin .admin-hdr h2{color:var(--crema) !important;}
+#page-admin .admin-hdr p{color:rgba(240,232,214,.68) !important;}
+#page-admin .admin-list{
+  background:rgba(255,255,255,.96) !important;
+  box-shadow:0 18px 48px rgba(0,0,0,.28);
+}
+/* Asegura que las tarjetas del árbol reciban clic/pointer correctamente */
+#page-arbol .tree-person-card,
+#page-arbol .tree-person-card *{pointer-events:all;}
+
+
+/* Ajuste definitivo: líneas verticales largas, simétricas y árbol compacto */
+#arbol-svg{min-height:760px!important;}
+.tree-legend-note{font-size:12px;color:#1C2B3A;}
+
+
+
+/* ── Added: wider tree spacing support + tree search bar ── */
+.tree-search-box{
+  display:flex;align-items:center;gap:6px;
+  padding:2px 4px;border-radius:999px;
+  background:rgba(247,243,236,.95);
+  border:1px solid rgba(212,184,122,.55);
+}
+.tree-search-box input{
+  width:190px;max-width:28vw;
+  border:none;background:transparent;outline:none;
+  padding:7px 9px;font-family:'Lora',serif;font-size:12px;
+  color:var(--navy);
+}
+.tree-search-box input::placeholder{color:rgba(28,43,58,.55);}
+.tree-search-box button{
+  border:none!important;box-shadow:none!important;
+  background:var(--bronce)!important;color:white!important;
+  padding:7px 12px!important;border-radius:999px!important;
+  font-size:10px!important;
+}
+.tree-person-card.search-hit rect:first-of-type{
+  stroke:#F8E7A1!important;stroke-width:4!important;
+  filter:url(#ancestryShadow);
+}
+.tree-person-card.search-hit{
+  animation:treeSearchPulse 1.25s ease-in-out 0s 3;
+}
+@keyframes treeSearchPulse{
+  0%,100%{opacity:1;}
+  50%{opacity:.72;}
+}
+@media(max-width:900px){
+  .tree-search-box{order:10;width:100%;justify-content:space-between;}
+  .tree-search-box input{width:100%;max-width:none;}
+}
+
+</style>
+
+<style id="chatgpt-searchfix">
+.tree-search-btn,#treeSearchBtn,.btn-search{
+display:inline-flex!important;
+align-items:center!important;
+justify-content:center!important;
+white-space:nowrap!important;
+padding:8px 16px!important;
+line-height:1.2!important;
+height:36px!important;
+overflow:hidden!important;
+}
+
+
+/* ── Corrección final: botón Buscar alineado dentro del árbol ── */
+.tree-stage-toolbar .tree-search-box button,
+.tree-stage-toolbar button.tree-search-submit{
+  width:auto!important;
+  min-width:74px!important;
+  height:32px!important;
+  padding:0 16px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  line-height:1!important;
+  font-size:12px!important;
+  font-family:'Lora',serif!important;
+  letter-spacing:.2px!important;
+  white-space:nowrap!important;
+  overflow:visible!important;
+  box-sizing:border-box!important;
+  border-radius:999px!important;
+}
+.tree-search-box{
+  min-height:38px!important;
+  align-items:center!important;
+}
+.tree-search-box input{
+  height:32px!important;
+  line-height:32px!important;
+  padding-top:0!important;
+  padding-bottom:0!important;
+}
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="brand" onclick="goPage('inicio')">
+    <div class="brand-seal">
+      <svg width="28" height="36" viewBox="0 0 28 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Remate superior en arco heráldico -->
+        <path d="M5 5 Q14 1 23 5 L21 7 Q14 4 7 7 Z" fill="#B8975A"/>
+        <!-- Serif superior (travesaño ancho) -->
+        <rect x="4" y="7" width="20" height="3" rx="0.8" fill="#B8975A"/>
+        <!-- Pequeños capiteles en esquinas -->
+        <rect x="4" y="6" width="4" height="5" rx="0.5" fill="#B8975A"/>
+        <rect x="20" y="6" width="4" height="5" rx="0.5" fill="#B8975A"/>
+        <!-- Fuste único central -->
+        <rect x="11" y="9.5" width="6" height="17" rx="0.5" fill="#B8975A"/>
+        <!-- Línea de lustre en el fuste -->
+        <rect x="12.5" y="10" width="1.5" height="15.5" rx="0.3" fill="rgba(255,255,255,0.18)"/>
+        <!-- Serif inferior (travesaño ancho) -->
+        <rect x="4" y="26" width="20" height="3" rx="0.8" fill="#B8975A"/>
+        <!-- Pequeños capiteles inferiores -->
+        <rect x="4" y="25" width="4" height="5" rx="0.5" fill="#B8975A"/>
+        <rect x="20" y="25" width="4" height="5" rx="0.5" fill="#B8975A"/>
+        <!-- Remate inferior en arco -->
+        <path d="M5 29 Q14 34 23 29 L21 27 Q14 32 7 27 Z" fill="#B8975A"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <span class="brand-eyebrow">Archivo Histórico</span>
+      <span class="brand-title">Genealogía Familia Illingworth</span>
+    </div>
+  </div>
+  <nav>
+    <button class="nav-btn active" onclick="goPage('inicio')">Inicio</button>
+    <button class="nav-btn" onclick="goPage('fichas')">Fichas</button>
+    <button class="nav-btn" onclick="goPage('arbol')">Árbol</button>
+    <button class="nav-btn" onclick="goPage('libro')">📖 Libro</button>
+    <button class="nav-btn admin-btn" onclick="goPage('admin')">⚙ Administrar</button>
+  </nav>
+</header>
+
+<!-- ══════════════ INICIO ══════════════ -->
+<div class="page active" id="page-inicio">
+  <div class="hero">
+    <div>
+      <div class="hero-eyebrow">Archivo Genealógico · Desde 1820</div>
+      <h1>Familia<br><em>Illingworth</em></h1>
+      <p class="hero-sub">Raíces, memoria e identidad familiar</p>
+      <p class="hero-intro">
+        Esta colección reúne los documentos, retratos y testimonios de las generaciones 
+        que conforman el linaje Illingworth — una familia cuya historia cruza continentes 
+        y siglos, desde su origen anglosajón hasta su arraigo en tierras americanas.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="hero-stat-num" id="stat-personas">0</span><span class="hero-stat-label">Personas</span></div>
+        <div class="hero-stat"><span class="hero-stat-num" id="stat-gens">9</span><span class="hero-stat-label">Generaciones</span></div>
+        <div class="hero-stat"><span class="hero-stat-num" id="stat-docs">0</span><span class="hero-stat-label">Documentos</span></div>
+      </div>
+    </div>
+    <div class="hero-seal">
+      <div class="seal-circle">
+        <svg width="90" height="130" viewBox="0 0 90 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Corona heráldica superior — tres puntas -->
+          <path d="M15 26 Q45 8 75 26 L71 30 Q45 14 19 30 Z" fill="#B8975A" opacity="0.85"/>
+          <line x1="45" y1="6" x2="45" y2="22" stroke="#B8975A" stroke-width="1.5" opacity="0.7"/>
+          <line x1="24" y1="14" x2="28" y2="24" stroke="#B8975A" stroke-width="1.2" opacity="0.6"/>
+          <line x1="66" y1="14" x2="62" y2="24" stroke="#B8975A" stroke-width="1.2" opacity="0.6"/>
+          <circle cx="45" cy="5"  r="3.5" fill="#B8975A" opacity="0.8"/>
+          <circle cx="22" cy="13" r="2.5" fill="#B8975A" opacity="0.65"/>
+          <circle cx="68" cy="13" r="2.5" fill="#B8975A" opacity="0.65"/>
+
+          <!-- Serif superior — travesaño único ancho con capiteles -->
+          <rect x="10" y="30" width="70" height="9"  rx="2" fill="#B8975A"/>
+          <rect x="10" y="27" width="8"  height="7"  rx="1.5" fill="#B8975A" opacity="0.7"/>
+          <rect x="72" y="27" width="8"  height="7"  rx="1.5" fill="#B8975A" opacity="0.7"/>
+
+          <!-- Fuste único central con molduración -->
+          <rect x="37" y="38" width="16" height="54" rx="1.5" fill="#B8975A"/>
+          <!-- Lustre: línea de luz izquierda en el fuste -->
+          <rect x="39" y="39" width="3" height="52" rx="1" fill="rgba(255,255,255,0.14)"/>
+
+          <!-- Serif inferior — travesaño único ancho con capiteles -->
+          <rect x="10" y="91" width="70" height="9"  rx="2" fill="#B8975A"/>
+          <rect x="10" y="91" width="8"  height="7"  rx="1.5" fill="#B8975A" opacity="0.7"/>
+          <rect x="72" y="91" width="8"  height="7"  rx="1.5" fill="#B8975A" opacity="0.7"/>
+
+          <!-- Remate inferior en arco heráldico -->
+          <path d="M15 100 Q45 118 75 100 L71 96 Q45 113 19 96 Z" fill="#B8975A" opacity="0.85"/>
+          <line x1="45" y1="118" x2="45" y2="104" stroke="#B8975A" stroke-width="1.5" opacity="0.5"/>
+          <circle cx="45" cy="120" r="3" fill="#B8975A" opacity="0.6"/>
+        </svg>
+      </div>
+      <span class="seal-label">Familia Illingworth</span>
+    </div>
+  </div>
+
+  <section class="intro-section">
+    <h2>Historia de la Familia</h2>
+    <div class="ornamento">· · · ✦ · · ·</div>
+    <div class="intro-grid">
+      <div class="intro-col">
+        <p>El apellido <strong>Illingworth</strong> tiene sus raíces en el condado de Yorkshire, 
+        en el norte de Inglaterra. Su etimología se remonta al anglosajón <em>Illing's worth</em>, 
+        que significa "el cercado o hacienda de Illing", y aparece documentado desde el siglo XII 
+        en registros parroquiales de Halifax y Bradford.</p>
+        <p>A lo largo de los siglos XVIII y XIX, miembros de esta familia comenzaron a emigrar 
+        hacia las Américas, trayendo consigo una tradición de trabajo, educación y fe que 
+        marcaría a sus descendientes en el nuevo continente.</p>
+        <p>Esta colección es el resultado de años de investigación documental, consulta de 
+        archivos civiles y eclesiásticos, y el invaluable testimonio oral de los miembros 
+        más longevos de la familia.</p>
+      </div>
+      <div class="intro-col">
+        <p>Los documentos aquí reunidos abarcan actas de nacimiento, certificados de bautismo, 
+        partidas matrimoniales, registros de defunción y fotografías que datan desde mediados 
+        del siglo XIX hasta nuestros días.</p>
+        <p>El árbol genealógico familiar registra <strong>nueve generaciones principales</strong>, 
+        con ramificaciones que conectan distintas ramas del linaje. Cada ficha individual 
+        preserva la identidad, el oficio y la historia de vida de cada persona.</p>
+        <p>Este archivo es un trabajo en constante construcción. Si tienes información, 
+        fotografías o documentos que puedan enriquecer esta colección, te invitamos 
+        a contribuir a la memoria familiar.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════ FICHAS ══════════════ -->
+<div class="page" id="page-fichas">
+  <div class="fichas-toolbar">
+    <input class="search-inp" type="text" id="s-buscar" placeholder="Buscar por nombre, lugar, oficio…" oninput="renderFichas()">
+    <select class="filter-sel" id="s-gen" onchange="renderFichas()">
+      <option value="">Todas las generaciones</option>
+      <option value="I">Gen. I · Tatara Tatara Tatarabuelo/a</option>
+      <option value="II">Gen. II · Tatara Tatarabuelo/a</option>
+      <option value="III">Gen. III · Tatarabuelo/a</option>
+      <option value="IV">Gen. IV · Bisabuelo/a</option>
+      <option value="V">Gen. V · Abuelo/a</option>
+      <option value="VI">Gen. VI · Padre / Madre</option>
+      <option value="VII">Gen. VII · Hijo/a</option>
+      <option value="VIII">Gen. VIII · Nieto/a</option>
+      <option value="IX">Gen. IX · Bisnieto/a</option>
+    </select>
+    <span class="count-badge" id="count-badge">0 registros</span>
+  </div>
+  <div class="fichas-grid" id="fichas-grid"></div>
+  <div class="pag-bar" id="pag-bar"></div>
+</div>
+
+<!-- ══════════════ ÁRBOL ══════════════ -->
+<div class="page" id="page-arbol">
+  <div class="ancestry-app-shell">
+    <aside class="tree-side-left">
+      <div class="mini-crest">I</div>
+      <div class="side-orn">· ✦ ·</div>
+      <span class="side-kicker">Bienvenido</span>
+      <h2>Archivo Histórico<br><strong>Illingworth</strong></h2>
+      <div class="side-orn">· ✦ ·</div>
+      <h3>Nuestra historia</h3>
+      <p>El apellido Illingworth tiene sus raíces en Inglaterra, especialmente en Yorkshire. Esta vista reúne las generaciones registradas para observar sus uniones, descendientes y conexiones familiares.</p>
+      <p>Aquí puedes arrastrar el árbol con la mano, acercar o alejar con la rueda, y seleccionar una ficha para ver sus detalles.</p>
+      <h3>Propósito de este archivo</h3>
+      <div class="purpose-item"><span>👥</span><p>Preservar la memoria familiar para las generaciones presentes y futuras.</p></div>
+      <div class="purpose-item"><span>📖</span><p>Documentar raíces, descendientes y conexiones familiares.</p></div>
+      <div class="purpose-item"><span>♡</span><p>Mantener vivo el legado Illingworth y fortalecer nuestro sentido de pertenencia.</p></div>
+    </aside>
+
+    <main class="tree-main-stage">
+      <div class="tree-stage-toolbar">
+        <button type="button" class="hand-btn active" title="Arrastrar con la mano">☝</button>
+        <button type="button" onclick="arbolZoom(0.85)" title="Acercar">＋</button>
+        <button type="button" onclick="arbolZoom(1.18)" title="Alejar">−</button>
+        <button type="button" onclick="arbolResetView()" title="Reiniciar vista">⛶</button>
+        <div class="tree-search-box">
+          <input id="arbol-search-input" list="arbol-search-list" type="search" placeholder="Buscar nombre…" onkeydown="if(event.key==='Enter'){buscarEnArbol();}">
+          <datalist id="arbol-search-list"></datalist>
+          <button type="button" class="tree-search-submit" onclick="buscarEnArbol()" title="Buscar en el árbol">Buscar</button>
+        </div>
+        <button type="button" class="panel-toggle-btn" onclick="togglePanelArbol()" title="Mostrar u ocultar panel de detalles">Detalles</button>
+        <span class="tree-toolbar-label">Arrastra para mover · rueda o pellizca para zoom</span>
+      </div>
+      <div class="arbol-wrap ancestry-tree-wrap">
+        <svg id="arbol-svg" viewBox="0 0 1100 640" width="100%" role="img" aria-label="Árbol genealógico de la familia Illingworth"></svg>
+      </div>
+      <div class="gender-legend">
+        <span><i class="legend-male"></i>Hombre</span>
+        <span><i class="legend-female"></i>Mujer</span>
+        <span><i class="legend-unknown"></i>No especificado</span>
+      </div>
+    </main>
+
+    <aside class="tree-detail-panel" id="tree-detail-panel">
+      <button class="panel-close" type="button" onclick="togglePanelArbol(false)">×</button>
+      <div id="tree-detail-content">
+        <div class="detail-empty">
+          <div class="detail-avatar">I</div>
+          <h3>Selecciona una ficha</h3>
+          <p>Haz clic en una persona del árbol para ver su ficha familiar y abrirla completa aquí.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ══════════════ LIBRO ══════════════ -->
+<div class="page" id="page-libro">
+  <div class="libro-toolbar">
+    <div class="libro-title-area">
+      <span class="libro-eyebrow">Archivo Familiar</span>
+      <h2 class="libro-heading">Historia de la Familia Illingworth</h2>
+    </div>
+    <div class="libro-actions">
+      <button class="btn-libro-accion" id="btn-libro-fs" onclick="fullscreenLibro()" style="display:none">⛶ Pantalla completa</button>
+    </div>
+  </div>
+
+  <div class="libro-viewer-wrap" id="libro-viewer-wrap">
+
+    <!-- Estado vacío -->
+    <div class="libro-empty" id="libro-empty" style="display:none">
+      <div class="libro-empty-ornamento">
+        <svg width="60" height="70" viewBox="0 0 60 70" fill="none">
+          <path d="M10 10 Q30 2 50 10 L47 14 Q30 7 13 14Z" fill="#B8975A" opacity="0.5"/>
+          <rect x="6" y="14" width="16" height="5" rx="1" fill="#B8975A" opacity="0.5"/>
+          <rect x="38" y="14" width="16" height="5" rx="1" fill="#B8975A" opacity="0.5"/>
+          <rect x="10" y="18" width="6" height="34" rx="1" fill="#B8975A" opacity="0.5"/>
+          <rect x="44" y="18" width="6" height="34" rx="1" fill="#B8975A" opacity="0.5"/>
+          <rect x="11" y="33" width="38" height="5" rx="1" fill="#B8975A" opacity="0.5"/>
+          <rect x="6" y="51" width="16" height="5" rx="1" fill="#B8975A" opacity="0.5"/>
+          <rect x="38" y="51" width="16" height="5" rx="1" fill="#B8975A" opacity="0.5"/>
+          <path d="M10 56 Q30 66 50 56 L47 52 Q30 62 13 52Z" fill="#B8975A" opacity="0.5"/>
+        </svg>
+      </div>
+      <h3 class="libro-empty-title">El libro de la familia</h3>
+      <p class="libro-empty-desc">Incrusta el enlace de tu publicación en Canva, Google Slides, Issuu u otra plataforma para visualizarlo aquí como una revista interactiva.</p>
+      <button class="libro-empty-btn" onclick="abrirDialogoCanva()">🔗 Pegar enlace del libro</button>
+      <div class="libro-empty-instrucciones">
+        <div class="libro-instruc-item">
+          <span class="libro-instruc-num">1</span>
+          <span>En <strong>Canva</strong>: Compartir → Más → Incrustar → copia la URL del <code>src</code></span>
+        </div>
+        <div class="libro-instruc-item">
+          <span class="libro-instruc-num">2</span>
+          <span>En <strong>Issuu</strong>: Share → Embed → copia la URL del <code>src</code></span>
+        </div>
+        <div class="libro-instruc-item">
+          <span class="libro-instruc-num">3</span>
+          <span>Cualquier <strong>URL pública</strong> de página web o documento en línea</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Diálogo URL -->
+    <div class="canva-dialog" id="canva-dialog" style="display:none">
+      <div class="canva-dialog-inner">
+        <div class="canva-dialog-hdr">
+          <h3>Enlace del libro</h3>
+          <button onclick="cerrarDialogoCanva()" style="background:none;border:none;color:rgba(240,232,214,0.5);font-size:22px;cursor:pointer;line-height:1;">✕</button>
+        </div>
+        <p class="canva-dialog-desc">
+          Pega la URL embed de tu publicación.<br>
+          <strong>En Canva:</strong> Compartir → <strong>Más</strong> → <strong>Incrustar</strong> → copia la URL que aparece dentro de <code>src="…"</code> en el código iframe. Esa URL termina en <code>/view?embed</code>.<br><br>
+          <span style="color:rgba(240,232,214,0.4);font-size:11px;">⚠ Si Canva muestra "página en blanco": en Configuración del diseño activa "Permitir que cualquiera vea". Si sigue sin funcionar, publica el diseño como sitio web (Canva → Compartir → Publicar como sitio web) y usa esa URL directamente.</span>
+        </p>
+        <input id="canva-url-input" class="canva-url-inp" type="text" placeholder="https://www.canva.com/design/…/view?embed">
+        <div class="canva-dialog-footer">
+          <button onclick="cerrarDialogoCanva()" class="canva-btn-cancel">Cancelar</button>
+          <button onclick="cargarUrlCanva()" class="canva-btn-ok">Visualizar libro →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Visor iframe — código embed exacto de Canva, siempre visible -->
+    <div class="libro-flip-wrap" id="libro-flip-wrap" style="display:flex">
+      <div class="libro-canva-outer">
+        <div class="libro-canva-inner">
+          <iframe
+            id="libro-iframe"
+            loading="eager"
+            src="https://www.canva.com/design/DAHLSDvOqcc/zDQ-WYNMxCZCW5g2FGNILw/view?embed"
+            allowfullscreen="allowfullscreen"
+            allow="fullscreen"
+            style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;padding:0;margin:0;"
+          ></iframe>
+        </div>
+        <div class="libro-esquina"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════ ADMIN ══════════════ -->
+<div class="page" id="page-admin">
+  <div class="admin-hdr">
+    <div>
+      <h2>Panel de Administración</h2>
+      <p style="font-size:12px;color:var(--sepia2);margin-top:4px;letter-spacing:0.5px;">Agrega, edita o elimina fichas familiares</p>
+    </div>
+    <div class="admin-actions">
+      <button class="btn-secondary" onclick="exportarDatos()">⬇ Exportar respaldo</button>
+      <label class="btn-secondary" style="cursor:pointer;display:flex;align-items:center;">
+        ⬆ Importar respaldo
+        <input type="file" accept=".json" style="display:none" onchange="importarDatos(event)">
+      </label>
+      <button class="btn-primary" onclick="abrirFormNuevo()">+ Nueva persona</button>
+    </div>
+  </div>
+  <div class="admin-search-wrap" style="margin:0 0 14px;display:flex;gap:10px;align-items:center;">
+    <input class="search-inp" type="text" id="admin-search" placeholder="Buscar persona en administración…" oninput="renderAdmin()" style="max-width:420px;background:rgba(255,255,255,0.96);">
+    <span class="count-badge" id="admin-count" style="color:rgba(247,243,236,0.75);"></span>
+  </div>
+  <div class="admin-list" id="admin-list"></div>
+</div>
+
+<!-- ══════════════ MODAL DETALLE ══════════════ -->
+<div class="modal-overlay" id="modal-overlay" onclick="cerrarModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-nav modal-nav-prev" onclick="navModal(-1)">‹</button>
+    <button class="modal-nav modal-nav-next" onclick="navModal(1)">›</button>
+    <button class="modal-close-btn" onclick="cerrarModalBtn()">✕</button>
+    <button class="btn-print" style="position:absolute;top:14px;right:56px;z-index:10;" onclick="imprimirFicha()">🖨 Imprimir</button>
+    <button class="btn-print btn-modal-edit" style="position:absolute;top:14px;right:156px;z-index:10;" onclick="editarFichaActual()">✎ Editar</button>
+    <div class="modal-hdr" id="modal-hdr"></div>
+    <div class="modal-tabs" id="modal-tabs"></div>
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+</div>
+
+<!-- ══════════════ FORM MODAL ══════════════ -->
+<div class="form-overlay" id="form-overlay" onclick="cerrarFormOverlay(event)">
+  <div class="form-modal" id="form-modal">
+    <div class="form-hdr">
+      <h3 id="form-title">Nueva Persona</h3>
+      <button class="form-hdr-close" onclick="cerrarForm()">✕</button>
+    </div>
+    <div class="form-body">
+      <input type="hidden" id="f-id">
+
+      <div class="form-section-title">Datos de Identificación</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Nombre Completo *</label>
+          <input class="form-input" id="f-nombre" placeholder="Ej: José María Illingworth">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Generación *</label>
+          <select class="form-select" id="f-gen">
+            <option value="">Seleccionar…</option>
+            <option value="I">I · Tatara Tatara Tatarabuelo/a</option>
+            <option value="II">II · Tatara Tatarabuelo/a</option>
+            <option value="III">III · Tatarabuelo/a</option>
+            <option value="IV">IV · Bisabuelo/a</option>
+            <option value="V">V · Abuelo/a</option>
+            <option value="VI">VI · Padre / Madre</option>
+            <option value="VII">VII · Hijo/a</option>
+            <option value="VIII">VIII · Nieto/a</option>
+            <option value="IX">IX · Bisnieto/a</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Género</label>
+          <select class="form-select" id="f-genero">
+            <option value="">No especificado</option>
+            <option value="M">Masculino</option>
+            <option value="F">Femenino</option>
+          </select>
+          <span class="form-hint">Define el color del cuadro en el árbol: azul o rosa</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Año de Nacimiento</label>
+          <input class="form-input" id="f-nac" placeholder="Ej: 1892">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Año de Fallecimiento</label>
+          <input class="form-input" id="f-fall" placeholder="Dejar vacío si vive">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Lugar de Origen</label>
+          <input class="form-input" id="f-lugar" placeholder="Ej: Guayaquil, Ecuador">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Oficio / Profesión</label>
+          <input class="form-input" id="f-oficio" placeholder="Ej: Comerciante">
+        </div>
+        <div class="form-group" style="display:none"></div>
+      </div>
+
+      <div class="form-section-title">Relaciones Familiares <span style="font-size:9px;color:var(--sepia2);font-weight:normal;letter-spacing:0;">(vinculan el árbol genealógico)</span></div>
+
+      <div style="background:rgba(184,151,90,0.06);border:1px solid rgba(184,151,90,0.2);padding:14px 16px;margin-bottom:14px;font-size:11px;color:var(--sepia2);line-height:1.7;">
+        ✦ Llena solo los campos que apliquen. El árbol se construye automáticamente desde estos vínculos.
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Hijo/a de → Padre</label>
+          <select class="form-select" id="f-padre">
+            <option value="">Sin registrar</option>
+          </select>
+          <span class="form-hint">Esta persona es hija del padre seleccionado</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Hijo/a de → Madre</label>
+          <select class="form-select" id="f-madre">
+            <option value="">Sin registrar</option>
+          </select>
+          <span class="form-hint">Esta persona es hija de la madre seleccionada</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Cónyuge de</label>
+          <select class="form-select" id="f-conyuge-id">
+            <option value="">Sin registrar</option>
+          </select>
+          <span class="form-hint">Se ubican al mismo nivel en el árbol</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Hermano/a de</label>
+          <select class="form-select" id="f-hermano-id">
+            <option value="">Sin registrar</option>
+          </select>
+          <span class="form-hint">Comparten nivel; hereda padres si el hermano los tiene</span>
+        </div>
+      </div>
+
+      <!-- Campo texto cónyuge (nombre libre, para mostrar en ficha) -->
+      <div class="form-row full">
+        <div class="form-group">
+          <label class="form-label">Nombre del cónyuge <span style="font-size:9px;opacity:0.6;">(texto libre, aparece en la ficha)</span></label>
+          <input class="form-input" id="f-conyuge" placeholder="Ej: María de los Ángeles Vargas">
+          <span class="form-hint">Si ya lo seleccionaste arriba, este campo se llenará solo</span>
+        </div>
+      </div>
+
+      <div class="form-section-title">Imágenes</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Foto Retrato</label>
+          <div class="upload-zone" onclick="document.getElementById('f-foto-input').click()">
+            <label class="upload-label">📷 Haz clic para subir foto</label>
+            <input type="file" id="f-foto-input" accept="image/*" onchange="previewImg(this,'prev-foto','f-foto-data')">
+          </div>
+          <div class="upload-preview"><img id="prev-foto" class="upload-thumb" style="display:none"></div>
+          <input type="hidden" id="f-foto-data">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Imagen del Acta / Documento</label>
+          <div class="upload-zone" onclick="document.getElementById('f-acta-input').click()">
+            <label class="upload-label">📜 Haz clic para subir documento</label>
+            <input type="file" id="f-acta-input" accept="image/*" onchange="previewImg(this,'prev-acta','f-acta-data')">
+          </div>
+          <div class="upload-preview"><img id="prev-acta" class="upload-thumb" style="display:none"></div>
+          <input type="hidden" id="f-acta-data">
+        </div>
+      </div>
+
+      <div class="form-section-title">Documento y Transcripción</div>
+      <div class="form-row full">
+        <div class="form-group">
+          <label class="form-label">Transcripción del Documento</label>
+          <textarea class="form-textarea tall" id="f-transcript" placeholder="Escribe aquí el texto del acta o documento histórico…"></textarea>
+        </div>
+      </div>
+
+      <div class="form-section-title">Biografía <span style="font-size:9px;color:var(--sepia2);"> (máx. 500 palabras)</span></div>
+      <div class="form-row full">
+        <div class="form-group">
+          <textarea class="form-textarea tall" id="f-bio" placeholder="Escribe una biografía de hasta 500 palabras…" oninput="contarPalabras(this,'bio-counter')"></textarea>
+          <span class="form-hint" id="bio-counter">0 / 500 palabras</span>
+        </div>
+      </div>
+
+      <div class="form-section-title">Datos Curiosos</div>
+      <div class="form-row full">
+        <div class="form-group">
+          <textarea class="form-textarea" id="f-curiosos" placeholder="Anécdotas, hechos interesantes, tradiciones familiares…"></textarea>
+        </div>
+      </div>
+    </div>
+    <div class="form-footer">
+      <button class="btn-secondary" onclick="cerrarForm()">Cancelar</button>
+      <button class="btn-primary" onclick="guardarPersona()">Guardar Persona</button>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="cerrarLightbox()">
+  <button class="lb-close" onclick="cerrarLightbox()">✕</button>
+  <img id="lb-img" src="" alt="">
+</div>
+
+<!-- Área de impresión oculta -->
+<div id="print-area"></div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Tooltip árbol -->
+<div class="tooltip-box" id="tooltip"></div>
+
+<script>
+// ══════════════════════════════════════
+//  DATOS
+// ══════════════════════════════════════
+const GEN_COLORS = {
+  I:'#5C3D2E', II:'#7B5230', III:'#8B6347', IV:'#B8975A',
+  V:'#4A7A58', VI:'#2E6B8A', VII:'#4A6E9B', VIII:'#6B4E9B', IX:'#9B4E6B'
+};
+const GEN_LABEL = {
+  I:'Tatara Tatara Tatarabuelo/a',
+  II:'Tatara Tatarabuelo/a',
+  III:'Tatarabuelo/a',
+  IV:'Bisabuelo/a',
+  V:'Abuelo/a',
+  VI:'Padre / Madre',
+  VII:'Hijo/a',
+  VIII:'Nieto/a',
+  IX:'Bisnieto/a'
+};
+
+// Cargar desde localStorage o usar datos de ejemplo
+function cargarDatos(){
+  const raw = localStorage.getItem('illingworth_db');
+  if(raw) return JSON.parse(raw);
+  return getDemoData();
+}
+
+function guardarDatos(db){
+  localStorage.setItem('illingworth_db', JSON.stringify(db));
+}
+
+let DB = cargarDatos();
+let modalIdx = 0; // índice dentro de filtradas
+let fichasFiltradas = [];
+let paginaActual = 1;
+const POR_PAGINA = 9;
+
+function yearValue(v){
+  const m=String(v||'').match(/\d{3,4}/);
+  return m ? parseInt(m[0],10) : 999999;
+}
+function sortByBirthThenName(a,b){
+  const ya=yearValue(a.nacimiento), yb=yearValue(b.nacimiento);
+  if(ya!==yb) return ya-yb;
+  return String(a.nombre||'').localeCompare(String(b.nombre||''),'es');
+}
+
+function getDemoData(){
+  return [
+    {id:1,gen:'I',nombre:'Thomas Illingworth Sr.',nacimiento:'1780',fallecimiento:'1848',lugar:'Yorkshire, Inglaterra',oficio:'Tejedor',conyuge:'Mary Hartley',conyuge_id:2,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'Fundador del linaje Illingworth en tierras americanas.',curiosos:'Cruzó el Atlántico tres veces.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:2,gen:'I',nombre:'Mary Hartley',nacimiento:'1785',fallecimiento:'1852',lugar:'Yorkshire, Inglaterra',oficio:'Costurera',conyuge:'Thomas Illingworth Sr.',conyuge_id:1,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:3,gen:'II',nombre:'William Illingworth',nacimiento:'1810',fallecimiento:'1878',lugar:'Lancashire, Inglaterra',oficio:'Comerciante',conyuge:'Catherine Moore',conyuge_id:4,padre_id:1,madre_id:2,hermano_id:'',transcript:'',bio:'Primer Illingworth en establecerse en América.',curiosos:'Aprendió español en seis meses.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:4,gen:'II',nombre:'Catherine Moore',nacimiento:'1815',fallecimiento:'1882',lugar:'Manchester, Inglaterra',oficio:'Ama de casa',conyuge:'William Illingworth',conyuge_id:3,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'',curiosos:'Mantuvo correspondencia con su hermana en Manchester por 40 años.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:5,gen:'III',nombre:'Robert Illingworth',nacimiento:'1840',fallecimiento:'1905',lugar:'América',oficio:'Hacendado',conyuge:'Isabel Fernández',conyuge_id:6,padre_id:3,madre_id:4,hermano_id:'',transcript:'',bio:'Primer Illingworth nacido en tierra americana.',curiosos:'Hablaba inglés con sus padres y español con sus empleados.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:6,gen:'III',nombre:'Isabel Fernández',nacimiento:'1845',fallecimiento:'1910',lugar:'América',oficio:'Maestra',conyuge:'Robert Illingworth',conyuge_id:5,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'Fundó una escuela en su hacienda.',curiosos:'Coleccionaba plantas medicinales.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:7,gen:'III',nombre:'James Illingworth',nacimiento:'1843',fallecimiento:'1900',lugar:'América',oficio:'Abogado',conyuge:'',conyuge_id:'',padre_id:3,madre_id:4,hermano_id:5,transcript:'',bio:'Hermano de Robert, ejerció el derecho.',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:8,gen:'IV',nombre:'Carlos Illingworth',nacimiento:'1868',fallecimiento:'1932',lugar:'América',oficio:'Político',conyuge:'Mercedes Aguirre',conyuge_id:9,padre_id:5,madre_id:6,hermano_id:'',transcript:'',bio:'Primer Illingworth en la vida pública.',curiosos:'Primer de la familia en tener automóvil (1908).',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:9,gen:'IV',nombre:'Mercedes Aguirre',nacimiento:'1872',fallecimiento:'1940',lugar:'América',oficio:'Pianista',conyuge:'Carlos Illingworth',conyuge_id:8,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'Compuso piezas para cada uno de sus hijos.',curiosos:'Tres partituras originales se conservan.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:10,gen:'IV',nombre:'Elena Illingworth',nacimiento:'1870',fallecimiento:'1935',lugar:'América',oficio:'Enfermera',conyuge:'',conyuge_id:'',padre_id:5,madre_id:6,hermano_id:8,transcript:'',bio:'Hermana de Carlos.',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:11,gen:'V',nombre:'Eduardo Illingworth',nacimiento:'1895',fallecimiento:'1960',lugar:'América',oficio:'Médico',conyuge:'Rosa Varela',conyuge_id:12,padre_id:8,madre_id:9,hermano_id:'',transcript:'',bio:'Médico de cabecera reconocido.',curiosos:'Guardaba fichas de más de 2000 pacientes.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:12,gen:'V',nombre:'Rosa Varela',nacimiento:'1898',fallecimiento:'1965',lugar:'América',oficio:'Ama de casa',conyuge:'Eduardo Illingworth',conyuge_id:11,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:13,gen:'V',nombre:'Ana Illingworth',nacimiento:'1898',fallecimiento:'1970',lugar:'América',oficio:'Profesora universitaria',conyuge:'',conyuge_id:'',padre_id:8,madre_id:9,hermano_id:11,transcript:'',bio:'Primera universitaria de la familia.',curiosos:'Biblioteca de más de 3000 volúmenes.',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:14,gen:'VI',nombre:'Ernesto Illingworth de...',nacimiento:'1930',fallecimiento:'',lugar:'México',oficio:'',conyuge:'',conyuge_id:'',padre_id:11,madre_id:12,hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:15,gen:'VII',nombre:'Miguel Angel Illingworth',nacimiento:'1962',fallecimiento:'',lugar:'Juárez, Chihuahua',oficio:'',conyuge:'Rocío Ríos',conyuge_id:16,padre_id:14,madre_id:'',hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:16,gen:'VII',nombre:'Rocío Ríos',nacimiento:'1960',fallecimiento:'',lugar:'Fresnillo',oficio:'',conyuge:'Miguel Angel Illingworth',conyuge_id:15,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:17,gen:'VIII',nombre:'Ernesto Illingworth',nacimiento:'1985',fallecimiento:'',lugar:'Fresnillo, Zacatecas',oficio:'',conyuge:'Diana Vela',conyuge_id:19,padre_id:15,madre_id:16,hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:18,gen:'VIII',nombre:'Miguel Kenneth Illingworth',nacimiento:'1983',fallecimiento:'',lugar:'Zacatecas',oficio:'',conyuge:'',conyuge_id:'',padre_id:15,madre_id:16,hermano_id:17,transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:19,gen:'VIII',nombre:'Diana Vela',nacimiento:'1981',fallecimiento:'',lugar:'El Plateado, Zacatecas',oficio:'',conyuge:'Ernesto Illingworth',conyuge_id:17,padre_id:'',madre_id:'',hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+    {id:20,gen:'IX',nombre:'Ivanna Illingworth',nacimiento:'1990',fallecimiento:'',lugar:'Los Angeles, California',oficio:'',conyuge:'',conyuge_id:'',padre_id:17,madre_id:19,hermano_id:'',transcript:'',bio:'',curiosos:'',foto:'',acta:'',foto_data:'',acta_data:''},
+  ];
+}
+
+// ══════════════════════════════════════
+//  NAVEGACIÓN
+// ══════════════════════════════════════
+function goPage(p){
+  document.querySelectorAll('.page').forEach(el=>el.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(el=>el.classList.remove('active'));
+  document.getElementById('page-'+p).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(el=>{
+    const t=el.textContent.toLowerCase();
+    if(p==='inicio'&&t.includes('inicio')) el.classList.add('active');
+    else if(p==='fichas'&&t.includes('fichas')) el.classList.add('active');
+    else if(p==='arbol'&&t.includes('árbol')) el.classList.add('active');
+    else if(p==='libro'&&t.includes('libro')) el.classList.add('active');
+    else if(p==='admin'&&t.includes('admin')) el.classList.add('active');
+  });
+  if(p==='fichas'){paginaActual=1;renderFichas();}
+  if(p==='arbol') renderArbol();
+  if(p==='admin') renderAdmin();
+  if(p==='libro') initLibro();
+  actualizarStats();
+  window.scrollTo(0,0);
+}
+
+function actualizarStats(){
+  document.getElementById('stat-personas').textContent = DB.length;
+  document.getElementById('stat-docs').textContent = DB.filter(p=>p.acta||p.acta_data).length;
+}
+
+// ══════════════════════════════════════
+//  FICHAS
+// ══════════════════════════════════════
+function emoji(nombre){
+  const fem=['Catherine','Isabel','Mercedes','Ana','Rosa','María','Laura','Carmen','Patricia','Elena','Sofía','Beatriz','Guadalupe'];
+  return fem.some(n=>nombre.includes(n))?'👩':'👨';
+}
+
+function renderFichas(){
+  const q=(document.getElementById('s-buscar')||{value:''}).value.toLowerCase();
+  const gen=(document.getElementById('s-gen')||{value:''}).value;
+  fichasFiltradas = DB.filter(p=>{
+    const t=[p.nombre,p.lugar,p.oficio,p.nacimiento,p.conyuge||''].join(' ').toLowerCase();
+    return(!q||t.includes(q))&&(!gen||p.gen===gen);
+  });
+  document.getElementById('count-badge').textContent=fichasFiltradas.length+' registros';
+  const inicio=(paginaActual-1)*POR_PAGINA;
+  const pagina=fichasFiltradas.slice(inicio,inicio+POR_PAGINA);
+  const grid=document.getElementById('fichas-grid');
+  if(!pagina.length){
+    grid.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:60px;color:var(--sepia2);font-family:Playfair Display,serif;font-size:18px;">No se encontraron registros.</div>';
+    document.getElementById('pag-bar').innerHTML='';
+    return;
+  }
+  grid.innerHTML=pagina.map((p,i)=>{
+    const idx=inicio+i;
+    const colorGen=GEN_COLORS[p.gen]||'#8B6347';
+    const fotoHtml=p.foto_data?`<img src="${p.foto_data}" alt="">`:`<span style="font-size:24px">${emoji(p.nombre)}</span>`;
+    return`<div class="ficha-card" onclick="abrirModal(${idx})">
+      <div class="fc-num">№ ${String(p.id).padStart(3,'0')}</div>
+      <div class="fc-header">
+        <div class="fc-avatar">${fotoHtml}</div>
+        <div>
+          <div class="fc-nombre">${p.nombre}</div>
+          <div class="fc-gen" style="color:${colorGen}">Gen. ${p.gen} · ${GEN_LABEL[p.gen]||''}</div>
+        </div>
+      </div>
+      <div class="fc-body">
+        <div class="fc-dato"><span class="fc-lbl">Vida</span><span class="fc-val">${p.nacimiento||'—'}${p.fallecimiento?' – '+p.fallecimiento:''}</span></div>
+        <div class="fc-dato"><span class="fc-lbl">Lugar</span><span class="fc-val">${p.lugar||'—'}</span></div>
+        <div class="fc-dato"><span class="fc-lbl">Oficio</span><span class="fc-val">${p.oficio||'—'}</span></div>
+        ${p.conyuge?`<div class="fc-dato"><span class="fc-lbl">Cónyuge</span><span class="fc-val">${p.conyuge}</span></div>`:''}
+      </div>
+      <div class="fc-footer">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <span style="font-size:10px;padding:2px 8px;background:var(--perg);border:1px solid var(--perg2);color:var(--sepia);border-radius:20px;">Gen. ${p.gen}</span>
+          ${p.acta_data?'<span style="font-size:10px;padding:2px 8px;background:var(--perg);border:1px solid var(--perg2);color:var(--sepia);border-radius:20px;">📜 Acta</span>':''}
+        </div>
+        <button class="btn-sm">Ver ficha →</button>
+      </div>
+    </div>`;
+  }).join('');
+  // paginación
+  const total=Math.ceil(fichasFiltradas.length/POR_PAGINA);
+  const pbar=document.getElementById('pag-bar');
+  if(total<=1){pbar.innerHTML='';return;}
+  let ph='';
+  for(let i=1;i<=total;i++) ph+=`<button class="pag-btn ${i===paginaActual?'active':''}" onclick="irPag(${i})">${i}</button>`;
+  pbar.innerHTML=ph;
+}
+
+function irPag(n){paginaActual=n;renderFichas();window.scrollTo(0,100);}
+
+// ══════════════════════════════════════
+//  MODAL DETALLE
+// ══════════════════════════════════════
+let zoomDoc=1;
+
+function abrirModal(idx){
+  modalIdx=idx;
+  const p=fichasFiltradas[idx];
+  const colorGen=GEN_COLORS[p.gen]||'#8B6347';
+  zoomDoc=1;
+
+  // Padre/madre strings
+  const padreObj=p.padre_id?DB.find(x=>x.id==p.padre_id):null;
+  const madreObj=p.madre_id?DB.find(x=>x.id==p.madre_id):null;
+  const hijosObjs=DB.filter(x=>x.padre_id==p.id||x.madre_id==p.id).sort(sortByBirthThenName);
+
+  // Header
+  const fotoHtml=p.foto_data
+    ?`<img src="${p.foto_data}" alt="${p.nombre}" style="width:100%;height:100%;object-fit:cover;">`
+    :`<span style="font-size:44px">${emoji(p.nombre)}</span>`;
+
+  document.getElementById('modal-hdr').innerHTML=`
+    <div class="modal-avatar" onclick="ampliarFotoModal('${p.foto_data}','${emoji(p.nombre)}')">${fotoHtml}</div>
+    <div class="modal-hdr-info">
+      <h2>${p.nombre}</h2>
+      <span class="gen-badge" style="color:${colorGen};border-color:${colorGen}">Generación ${p.gen} · ${GEN_LABEL[p.gen]||''}</span>
+      <div class="meta-grid">
+        <div class="meta-item"><span class="meta-lbl">Nacimiento</span><span class="meta-val">${p.nacimiento||'—'}</span></div>
+        ${p.fallecimiento?`<div class="meta-item"><span class="meta-lbl">Fallecimiento</span><span class="meta-val">${p.fallecimiento}</span></div>`:''}
+        <div class="meta-item"><span class="meta-lbl">Lugar</span><span class="meta-val">${p.lugar||'—'}</span></div>
+        <div class="meta-item"><span class="meta-lbl">Oficio</span><span class="meta-val">${p.oficio||'—'}</span></div>
+        ${p.conyuge?`<div class="meta-item"><span class="meta-lbl">Cónyuge</span><span class="meta-val">${p.conyuge}</span></div>`:''}
+      </div>
+    </div>`;
+
+  // Tabs
+  const tabs=[
+    {id:'doc',label:'📜 Documento'},
+    {id:'transcript',label:'✍ Transcripción'},
+    {id:'bio',label:'📖 Biografía'},
+    {id:'curiosos',label:'✦ Datos Curiosos'},
+    {id:'rels',label:'👨‍👩‍👧 Familia'},
+  ];
+  document.getElementById('modal-tabs').innerHTML=tabs.map((t,i)=>
+    `<button class="m-tab ${i===0?'active':''}" onclick="switchMTab('${t.id}',this)">${t.label}</button>`
+  ).join('');
+
+  // Panels
+  document.getElementById('modal-content').innerHTML=`
+    <div class="m-panel active" id="mp-doc">
+      <div class="zoom-bar">
+        <button class="zoom-btn" onclick="cambiarZoom(-0.25)">−</button>
+        <span class="zoom-pct" id="zoom-pct">100%</span>
+        <button class="zoom-btn" onclick="cambiarZoom(0.25)">+</button>
+        <button class="zoom-btn" onclick="resetZoom()" title="Restablecer">↺</button>
+        <span style="font-size:10px;color:var(--sepia2);margin-left:6px;">Haz clic en la imagen para ampliar</span>
+      </div>
+      <div class="doc-viewer" id="doc-viewer">
+        ${p.acta_data
+          ?`<div id="doc-zoom-wrap" style="transform:scale(1);transform-origin:top left;transition:transform 0.2s;">
+              <img src="${p.acta_data}" alt="Documento" style="display:block;max-width:100%;filter:sepia(15%);" onclick="abrirLightbox('${p.acta_data}')">
+            </div>`
+          :`<div class="doc-ph" onclick="">
+              <div class="doc-ph-icon">📜</div>
+              <div class="doc-ph-name">${p.acta||'Sin documento cargado'}</div>
+              <div style="font-size:10px;color:var(--sepia2);margin-top:4px;">Sube el documento desde el panel de Administración</div>
+            </div>`
+        }
+      </div>
+    </div>
+    <div class="m-panel" id="mp-transcript">
+      <div class="font-bar">
+        <span class="font-lbl">Tamaño:</span>
+        <button class="f-btn" style="font-size:12px" onclick="cambiarFont(12)">A</button>
+        <button class="f-btn" style="font-size:14px" onclick="cambiarFont(14)">A</button>
+        <button class="f-btn" style="font-size:17px" onclick="cambiarFont(17)">A</button>
+      </div>
+      <div class="transcript-box" id="transcript-box">
+        ${p.transcript||'<em style="color:var(--sepia2)">Sin transcripción registrada.</em>'}
+      </div>
+    </div>
+    <div class="m-panel" id="mp-bio">
+      <div class="bio-box">
+        ${p.bio
+          ?p.bio.split('\n').map(l=>l.trim()?`<p>${l}</p>`:'').join('')
+          :'<em style="color:var(--sepia2)">Sin biografía registrada.</em>'}
+      </div>
+    </div>
+    <div class="m-panel" id="mp-curiosos">
+      <div class="curiosos-box">
+        ${p.curiosos||'<em style="color:var(--sepia2)">Sin datos curiosos registrados.</em>'}
+      </div>
+    </div>
+    <div class="m-panel" id="mp-rels">
+      <div class="rels-grid">
+        <div class="rel-group">
+          <h4>Padres</h4>
+          ${padreObj?`<div class="rel-chip" onclick="irAPersona(${DB.indexOf(padreObj)})">${emoji(padreObj.nombre)} ${padreObj.nombre}</div>`:'<span style="font-size:12px;color:var(--sepia2);">No registrado</span>'}
+          ${madreObj?`<div class="rel-chip" onclick="irAPersona(${DB.indexOf(madreObj)})">${emoji(madreObj.nombre)} ${madreObj.nombre}</div>`:''}
+        </div>
+        <div class="rel-group">
+          <h4>Hijos / Descendientes</h4>
+          ${hijosObjs.length
+            ?hijosObjs.map(h=>`<div class="rel-chip" onclick="irAPersona(${DB.indexOf(h)})">${emoji(h.nombre)} ${h.nombre}</div>`).join('')
+            :'<span style="font-size:12px;color:var(--sepia2);">Sin descendientes registrados</span>'}
+        </div>
+        <div class="rel-group">
+          <h4>Cónyuge</h4>
+          ${p.conyuge
+            ?`<div class="rel-chip">⚭ ${p.conyuge}</div>`
+            :'<span style="font-size:12px;color:var(--sepia2);">No registrado</span>'}
+        </div>
+        <div class="rel-group">
+          <h4>Hermanos</h4>
+          ${(() => {
+            const herm = DB.filter(x=>x.id!==p.id&&((p.padre_id&&x.padre_id==p.padre_id)||(p.madre_id&&x.madre_id==p.madre_id)));
+            return herm.length
+              ? herm.map(h=>`<div class="rel-chip" onclick="irAPersona(${DB.indexOf(h)})">${emoji(h.nombre)} ${h.nombre}</div>`).join('')
+              : '<span style="font-size:12px;color:var(--sepia2);">No registrados</span>';
+          })()}
+        </div>
+      </div>
+    </div>`;
+
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function irAPersona(dbIdx){
+  const filtIdx=fichasFiltradas.indexOf(DB[dbIdx]);
+  if(filtIdx>=0) abrirModal(filtIdx);
+  else{
+    // buscar sin filtro
+    fichasFiltradas=[...DB];
+    const fi=fichasFiltradas.indexOf(DB[dbIdx]);
+    if(fi>=0) abrirModal(fi);
+  }
+}
+
+function navModal(dir){
+  const newIdx=modalIdx+dir;
+  if(newIdx<0||newIdx>=fichasFiltradas.length) return;
+  abrirModal(newIdx);
+}
+
+function switchMTab(id, btn){
+  document.querySelectorAll('.m-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.m-panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('mp-'+id).classList.add('active');
+}
+
+function cambiarZoom(d){
+  zoomDoc=Math.min(3,Math.max(0.5,zoomDoc+d));
+  const w=document.getElementById('doc-zoom-wrap');
+  if(w) w.style.transform=`scale(${zoomDoc})`;
+  const pct=document.getElementById('zoom-pct');
+  if(pct) pct.textContent=Math.round(zoomDoc*100)+'%';
+}
+function resetZoom(){
+  zoomDoc=1;
+  const w=document.getElementById('doc-zoom-wrap');
+  if(w) w.style.transform='scale(1)';
+  const pct=document.getElementById('zoom-pct');
+  if(pct) pct.textContent='100%';
+}
+function cambiarFont(s){
+  const b=document.getElementById('transcript-box');
+  if(b) b.style.fontSize=s+'px';
+}
+
+function ampliarFotoModal(src, emj){
+  if(src){abrirLightbox(src);return;}
+  // placeholder
+  const lb=document.getElementById('lightbox');
+  document.getElementById('lb-img').style.display='none';
+  lb.innerHTML=`<button class="lb-close" onclick="cerrarLightbox()">✕</button>
+    <div style="text-align:center"><div style="font-size:200px">${emj}</div>
+    <div style="color:rgba(255,255,255,0.4);font-size:12px;letter-spacing:2px;margin-top:16px;font-family:Lora,serif;text-transform:uppercase">Sin foto cargada</div></div>`;
+  lb.classList.add('open');
+}
+
+function cerrarModal(e){if(e.target===document.getElementById('modal-overlay')) cerrarModalBtn();}
+function cerrarModalBtn(){document.getElementById('modal-overlay').classList.remove('open');document.body.style.overflow='';}
+
+function abrirLightbox(src){
+  const lb=document.getElementById('lightbox');
+  lb.innerHTML=`<button class="lb-close" onclick="cerrarLightbox()">✕</button><img id="lb-img" src="${src}" alt="">`;
+  lb.classList.add('open');
+}
+function cerrarLightbox(){document.getElementById('lightbox').classList.remove('open');}
+
+// ══════════════════════════════════════
+//  ÁRBOL SVG — layout jerárquico real
+// ══════════════════════════════════════
+
+
+// ══════════════════════════════════════
+//  MOTOR AUTORREPARABLE DE RELACIONES
+//  Recalcula vínculos antes de dibujar/guardar para que el árbol se restaure
+//  aunque se elimine una persona central y después se vuelva a agregar.
+// ══════════════════════════════════════
+const ARCHIVO_ELIMINADOS_KEY = 'illingworth_eliminados_relaciones_v1';
+
+function normalizarNombreGenealogico(v){
+  return String(v||'')
+    .toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .replace(/[^a-z0-9\s]/g,' ')
+    .replace(/\s+/g,' ')
+    .trim();
+}
+function idExiste(id){
+  if(id===undefined||id===null||id==='') return false;
+  return DB.some(p=>String(p.id)===String(id));
+}
+function personaPorIdSeguro(id){
+  return DB.find(p=>String(p.id)===String(id)) || null;
+}
+function personaPorNombreExacto(nombre){
+  const n=normalizarNombreGenealogico(nombre);
+  if(!n) return null;
+  return DB.find(p=>normalizarNombreGenealogico(p.nombre)===n) || null;
+}
+function cargarArchivoEliminados(){
+  try{return JSON.parse(localStorage.getItem(ARCHIVO_ELIMINADOS_KEY)||'[]')||[];}catch(e){return [];} 
+}
+function guardarArchivoEliminados(arr){
+  try{localStorage.setItem(ARCHIVO_ELIMINADOS_KEY, JSON.stringify(arr||[]));}catch(e){}
+}
+function archivarPersonaEliminada(p){
+  if(!p) return;
+  const arr=cargarArchivoEliminados();
+  const key=normalizarNombreGenealogico(p.nombre);
+  const sin=arr.filter(x=>String(x.id)!==String(p.id) && normalizarNombreGenealogico(x.nombre)!==key);
+  sin.push({id:p.id,nombre:p.nombre,genero:p.genero||'',gen:p.gen||'',nacimiento:p.nacimiento||'',fallecimiento:p.fallecimiento||'',ts:Date.now()});
+  guardarArchivoEliminados(sin.slice(-80));
+}
+function buscarIdArchivadoPorNombre(nombre){
+  const key=normalizarNombreGenealogico(nombre);
+  if(!key) return null;
+  const arr=cargarArchivoEliminados();
+  for(let i=arr.length-1;i>=0;i--){
+    if(normalizarNombreGenealogico(arr[i].nombre)===key && !idExiste(arr[i].id)) return arr[i].id;
+  }
+  return null;
+}
+function companeroRegistrado(p){
+  if(!p) return null;
+  if(p.conyuge_id && idExiste(p.conyuge_id)) return personaPorIdSeguro(p.conyuge_id);
+  if(p.conyuge){
+    const byName=personaPorNombreExacto(p.conyuge);
+    if(byName) return byName;
+  }
+  const reciprocal = DB.find(x=>String(x.conyuge_id)===String(p.id) || normalizarNombreGenealogico(x.conyuge)===normalizarNombreGenealogico(p.nombre));
+  return reciprocal || null;
+}
+function edadOrden(p){
+  const n=parseInt(String(p?.nacimiento||'').match(/\d{3,4}/)?.[0]||'9999',10);
+  return Number.isFinite(n)?n:9999;
+}
+function autoRepararRelaciones(opts={}){
+  if(!Array.isArray(DB)) return false;
+  let changed=false;
+  const byName = new Map();
+  DB.forEach(p=>{ const k=normalizarNombreGenealogico(p.nombre); if(k&&!byName.has(k)) byName.set(k,p); });
+
+  // 1) Si una persona fue eliminada y luego re-agregada con otro ID, redirigir referencias al nuevo registro.
+  //    Esto corrige árboles ya desarmados: hijos apuntando a un ID viejo que ya no existe.
+  const eliminados=cargarArchivoEliminados();
+  eliminados.forEach(old=>{
+    const nuevo=byName.get(normalizarNombreGenealogico(old.nombre));
+    if(!nuevo || String(nuevo.id)===String(old.id)) return;
+    DB.forEach(p=>{
+      ['padre_id','madre_id','conyuge_id','hermano_id'].forEach(f=>{
+        if(String(p[f])===String(old.id)){ p[f]=nuevo.id; changed=true; }
+      });
+      if(normalizarNombreGenealogico(p.conyuge)===normalizarNombreGenealogico(old.nombre)){
+        p.conyuge=nuevo.nombre; p.conyuge_id=nuevo.id; changed=true;
+      }
+    });
+  });
+
+  // 2) Cónyuges recíprocos y recuperación por nombre.
+  DB.forEach(p=>{
+    if(p.conyuge_id && !idExiste(p.conyuge_id) && p.conyuge){
+      const q=personaPorNombreExacto(p.conyuge);
+      if(q){ p.conyuge_id=q.id; changed=true; }
+    }
+    if(!p.conyuge_id && p.conyuge){
+      const q=personaPorNombreExacto(p.conyuge);
+      if(q){ p.conyuge_id=q.id; changed=true; }
+    }
+    const q=companeroRegistrado(p);
+    if(q){
+      if(!p.conyuge_id || String(p.conyuge_id)!==String(q.id)){ p.conyuge_id=q.id; changed=true; }
+      if(!p.conyuge || p.conyuge!==q.nombre){ p.conyuge=q.nombre; changed=true; }
+      if(!q.conyuge_id || String(q.conyuge_id)!==String(p.id)){ q.conyuge_id=p.id; changed=true; }
+      if(!q.conyuge || q.conyuge!==p.nombre){ q.conyuge=p.nombre; changed=true; }
+    }
+  });
+
+  // 3) Hermanos: si un hermano tiene padres, el otro puede heredarlos.
+  for(let pass=0; pass<10; pass++){
+    DB.forEach(p=>{
+      if(p.hermano_id && idExiste(p.hermano_id)){
+        const h=personaPorIdSeguro(p.hermano_id);
+        if(h){
+          if((!p.padre_id || !idExiste(p.padre_id)) && h.padre_id && idExiste(h.padre_id)){ p.padre_id=h.padre_id; changed=true; }
+          if((!p.madre_id || !idExiste(p.madre_id)) && h.madre_id && idExiste(h.madre_id)){ p.madre_id=h.madre_id; changed=true; }
+        }
+      }
+    });
+  }
+
+  // 4) Si falta padre/madre por haber eliminado una pieza central, recuperar desde el cónyuge del otro padre.
+  DB.forEach(c=>{
+    const padreOk=idExiste(c.padre_id), madreOk=idExiste(c.madre_id);
+    if(!padreOk && madreOk){
+      const madre=personaPorIdSeguro(c.madre_id);
+      const sp=companeroRegistrado(madre);
+      if(sp && String(sp.id)!==String(c.id)){ c.padre_id=sp.id; changed=true; }
+    }
+    if(!madreOk && padreOk){
+      const padre=personaPorIdSeguro(c.padre_id);
+      const sp=companeroRegistrado(padre);
+      if(sp && String(sp.id)!==String(c.id)){ c.madre_id=sp.id; changed=true; }
+    }
+  });
+
+  // 5) Evitar auto-referencias o ciclos obvios.
+  DB.forEach(p=>{
+    ['padre_id','madre_id','conyuge_id','hermano_id'].forEach(f=>{
+      if(String(p[f])===String(p.id)){ p[f]=''; changed=true; }
+    });
+  });
+
+  if(changed && opts.save!==false) guardarDatos(DB);
+  return changed;
+}
+
+function generoPersona(p){
+  const explicit=String(p.genero||p.sexo||'').toLowerCase();
+  if(['f','femenino','mujer','female'].includes(explicit)) return 'F';
+  if(['m','masculino','hombre','male'].includes(explicit)) return 'M';
+  const nombre=String(p.nombre||'').toLowerCase();
+  const fem=['mary','maría','maria','catherine','isabel','isabella','mercedes','elena','rosa','ana','ann','anne','sarah','margaret','elizabeth','diana','ivanna','rocío','rocio','guadalupe','carmen','sofia','sofía','beatriz','patricia','josefa','antonieta','antonia','emily','eleanor','harriet'];
+  if(fem.some(n=>nombre.includes(n))) return 'F';
+  const masc=['thomas','william','robert','james','john','joseph','george','carlos','eduardo','ernesto','miguel','kenneth','charles','edward','jorge','guillermo','jaime','desiderio'];
+  if(masc.some(n=>nombre.includes(n))) return 'M';
+  return 'U';
+}
+function simboloGenero(p){
+  const g=generoPersona(p);
+  return g==='F'?'♀':(g==='M'?'♂':'•');
+}
+function seleccionarArbolPersona(ev, idx){
+  if(ev){ ev.stopPropagation(); }
+  if(arbolJustDragged) return;
+  actualizarPanelArbol(idx);
+}
+
+function seleccionarArbolPorElemento(el){
+  const card = el && el.closest ? el.closest('.tree-person-card') : null;
+  if(!card) return false;
+  const idx = Number(card.getAttribute('data-dbidx'));
+  if(!Number.isFinite(idx)) return false;
+  arbolJustDragged=false;
+  actualizarPanelArbol(idx);
+  return true;
+}
+
+function togglePanelArbol(forceOpen=false){
+  const panel=document.getElementById('tree-detail-panel');
+  const shell=document.querySelector('#page-arbol .ancestry-app-shell');
+  if(!panel||!shell) return;
+  const shouldOpen = forceOpen ? true : panel.classList.contains('collapsed');
+  panel.classList.toggle('collapsed', !shouldOpen);
+  shell.classList.toggle('detail-hidden', !shouldOpen);
+}
+
+function limpiarPanelArbol(){
+  const box=document.getElementById('tree-detail-content');
+  if(!box) return;
+  box.innerHTML=`<div class="detail-empty"><div class="detail-avatar">I</div><h3>Selecciona una ficha</h3><p>Haz clic en una persona del árbol para ver su ficha familiar y abrirla completa aquí.</p></div>`;
+}
+function actualizarPanelArbol(idx){
+  const p=DB[idx];
+  const box=document.getElementById('tree-detail-content');
+  if(!p||!box) return;
+  // Al seleccionar una persona en el árbol, abre siempre la columna derecha
+  // para que los detalles y el botón de editar estén disponibles.
+  togglePanelArbol(true);
+  const g=generoPersona(p);
+  const avatarClass=g==='F'?'female':(g==='U'?'unknown':'');
+  const sexClass=g==='F'?'female':(g==='U'?'unknown':'');
+  const avatar=p.foto_data?`<img src="${p.foto_data}" alt="">`:(p.nombre||'?').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+  const padres=[DB.find(x=>String(x.id)===String(p.padre_id))?.nombre, DB.find(x=>String(x.id)===String(p.madre_id))?.nombre].filter(Boolean).join('<br>')||'—';
+  const hijos=DB.filter(c=>String(c.padre_id)===String(p.id)||String(c.madre_id)===String(p.id)).sort(sortByBirthThenName).map(c=>`${c.nombre} ${c.nacimiento?'('+c.nacimiento+')':''}`).join('<br>')||'—';
+  const hermanos=DB.filter(x=>String(x.id)!==String(p.id)&&((p.padre_id&&String(x.padre_id)===String(p.padre_id))||(p.madre_id&&String(x.madre_id)===String(p.madre_id)))).sort(sortByBirthThenName).map(h=>`${h.nombre} ${h.nacimiento?'('+h.nacimiento+')':''}`).join('<br>')||'—';
+  box.innerHTML=`<div class="detail-card">
+    <div class="detail-head"><div class="detail-avatar ${avatarClass}">${avatar}</div><div style="flex:1"><h3 class="detail-name">${p.nombre||'Sin nombre'}</h3><div class="detail-life">${p.nacimiento||'—'}${p.fallecimiento?'–'+p.fallecimiento:''}</div></div><div class="detail-sex ${sexClass}">${simboloGenero(p)}</div></div>
+    <button class="detail-btn" onclick="abrirModal(${idx})">Abrir ficha completa</button>
+    <button class="detail-btn secondary" onclick="abrirFormEditar(${p.id})">Editar</button>
+    <button class="detail-btn close-panel-btn" onclick="togglePanelArbol(false)">Ocultar esta columna</button>
+    <div class="detail-tabs"><span class="active">Detalles</span><span>Notas</span></div>
+    <div class="detail-row"><label>Nombre completo</label><div>${p.nombre||'—'}</div></div>
+    <div class="detail-row"><label>Nacimiento</label><div>${p.nacimiento||'—'}<br>${p.lugar||'—'}</div></div>
+    <div class="detail-row"><label>Fallecimiento</label><div>${p.fallecimiento||'—'}</div></div>
+    <div class="detail-row"><label>Cónyuge</label><div>${p.conyuge||'—'}</div></div>
+    <div class="detail-row"><label>Padres</label><div>${padres}</div></div>
+    <div class="detail-row"><label>Hermanos</label><div>${hermanos}</div></div>
+    <div class="detail-row"><label>Hijos</label><div>${hijos}</div></div>
+    <div class="detail-row"><label>Biografía</label><div>${p.bio||'—'}</div></div>
+    <div class="detail-row"><label>Datos curiosos</label><div>${p.curiosos||'—'}</div></div>
+  </div>`;
+}
+
+function renderArbol(){
+  autoRepararRelaciones({save:true});
+  const svg = document.getElementById('arbol-svg');
+  // Layout profesional tipo Ancestry/FamilySearch:
+  // niveles más altos, líneas verticales simétricas y separación compacta entre hermanos.
+  const nW=168, nH=78, SPOUSE_GAP=44, SIBLING_GAP=42, LEVEL_H=310, PAD=96;
+
+  const GC = {I:'#5C3D2E',II:'#7B5230',III:'#8B6347',IV:'#B8975A',
+               V:'#4A7A58',VI:'#2E6B8A',VII:'#4A6E9B',VIII:'#6B4E9B',IX:'#9B4E6B'};
+
+  if(!DB.length){
+    svg.innerHTML='<text x="500" y="80" font-family="Lora,serif" font-size="14" fill="#A8896E" text-anchor="middle">No hay personas registradas aún.</text>';
+    svg.setAttribute('viewBox','0 0 1000 160'); return;
+  }
+
+  const sid = p => String(p.id);
+  const byId = id => DB.find(x=>String(x.id)===String(id));
+  const idSet = new Set(DB.map(p=>sid(p)));
+
+  // ── 1. Calcular nivel por padres/madres ──
+  const level = {};
+  DB.forEach(p=>{
+    if((!p.padre_id||!idSet.has(String(p.padre_id)))&&
+       (!p.madre_id||!idSet.has(String(p.madre_id)))) level[sid(p)]=0;
+  });
+  let changed=true;
+  for(let iter=0;iter<24&&changed;iter++){
+    changed=false;
+    DB.forEach(p=>{
+      const pl=level[sid(p)];
+      if(pl===undefined) return;
+      DB.filter(c=>(String(c.padre_id)===sid(p)||String(c.madre_id)===sid(p))).forEach(c=>{
+        const want=pl+1;
+        if(level[sid(c)]===undefined||level[sid(c)]<want){level[sid(c)]=want;changed=true;}
+      });
+    });
+  }
+  DB.forEach(p=>{ if(level[sid(p)]===undefined) level[sid(p)]=0; });
+
+  // Cónyuges en la misma fila
+  for(let pass=0;pass<6;pass++){
+    DB.forEach(p=>{
+      if(!p.conyuge_id||!idSet.has(String(p.conyuge_id))) return;
+      const a=sid(p), b=String(p.conyuge_id);
+      const lv=Math.max(level[a]??0, level[b]??0);
+      level[a]=lv; level[b]=lv;
+    });
+  }
+
+  // ── 2. Unidades familiares: persona sola o pareja ──
+  const paired = new Set();
+  const couples = [];
+  DB.slice().sort(sortByBirthThenName).forEach(p=>{
+    if(paired.has(sid(p))) return;
+    if(p.conyuge_id && idSet.has(String(p.conyuge_id))){
+      const q=byId(p.conyuge_id);
+      const members=[p,q].sort(sortByBirthThenName);
+      couples.push({members, lv:level[sid(p)]});
+      paired.add(sid(p)); paired.add(sid(q));
+    } else {
+      couples.push({members:[p], lv:level[sid(p)]});
+      paired.add(sid(p));
+    }
+  });
+
+  function coupleOf(p){
+    return couples.find(c=>c.members.some(m=>sid(m)===sid(p))) || {members:[p],lv:level[sid(p)]};
+  }
+
+  function uniqueChildren(members){
+    const seen=new Set();
+    const ch=[];
+    members.forEach(m=>{
+      DB.filter(c=>String(c.padre_id)===sid(m)||String(c.madre_id)===sid(m)).forEach(c=>{
+        if(!seen.has(sid(c))){seen.add(sid(c));ch.push(c);}
+      });
+    });
+    const unitsSeen=new Set();
+    return ch.filter(c=>{
+      const cu=coupleOf(c);
+      const key=cu.members.map(sid).sort().join('-');
+      if(unitsSeen.has(key)) return false;
+      unitsSeen.add(key); return true;
+    }).sort(sortByBirthThenName); // hijos alineados por fecha de nacimiento
+  }
+
+  function immediateUnitW(members){
+    return members.length===2 ? nW*2+SPOUSE_GAP : nW;
+  }
+
+  function hasRegisteredFamily(members){
+    return members.some(m=>
+      (m.conyuge_id && idSet.has(String(m.conyuge_id))) ||
+      DB.some(c=>String(c.padre_id)===sid(m)||String(c.madre_id)===sid(m))
+    );
+  }
+
+  function hasChildren(members){
+    return members.some(m=>DB.some(c=>String(c.padre_id)===sid(m)||String(c.madre_id)===sid(m)));
+  }
+
+  function unitKey(members){
+    return members.map(sid).sort().join('-');
+  }
+
+  // Espaciado familiar consolidado:
+  // - Si una ficha no tiene hijos registrados, se queda cerca de sus hermanos.
+  // - Si una ficha empieza a tener hijos, su propia rama reserva espacio hacia abajo
+  //   y horizontalmente solo cuando de verdad es necesario.
+  // - No se compactan filas individuo por individuo, porque eso rompe la unión
+  //   natural entre padres e hijos. Se compactan subárboles completos.
+  const SIMPLE_SIBLING_GAP = 42;
+  const BRANCH_SIBLING_GAP = 72;
+  const ROOT_GAP = 100;
+  const widthMemo = new Map();
+
+  function gapBetweenUnits(leftMembers, rightMembers){
+    const leftHasKids = hasChildren(leftMembers);
+    const rightHasKids = hasChildren(rightMembers);
+    // Hermanos simples permanecen muy cerca.
+    // Si alguno abre una rama, damos solo el espacio necesario, no un hueco exagerado.
+    if(leftHasKids && rightHasKids) return BRANCH_SIBLING_GAP;
+    if(leftHasKids || rightHasKids) return Math.round((SIMPLE_SIBLING_GAP + BRANCH_SIBLING_GAP) / 2);
+    return SIMPLE_SIBLING_GAP;
+  }
+
+  function unitW(members, stack=new Set()){
+    const key=unitKey(members);
+    if(widthMemo.has(key)) return widthMemo.get(key);
+    if(stack.has(key)) return immediateUnitW(members);
+    stack.add(key);
+
+    const selfW = immediateUnitW(members);
+    const children = uniqueChildren(members);
+    if(!children.length){
+      widthMemo.set(key,selfW); stack.delete(key); return selfW;
+    }
+
+    const childUnits = children.map(c=>coupleOf(c));
+    let chW=0;
+    childUnits.forEach((cu,i)=>{
+      if(i) chW += gapBetweenUnits(childUnits[i-1].members, cu.members);
+      chW += unitW(cu.members, new Set(stack));
+    });
+
+    const finalW = Math.max(selfW, chW);
+    widthMemo.set(key,finalW);
+    stack.delete(key);
+    return finalW;
+  }
+
+  const posX={}, posY={};
+  function placeUnit(members, centerX, visited=new Set()){
+    const keys=members.map(sid);
+    if(keys.some(k=>visited.has(k))) return;
+    keys.forEach(k=>visited.add(k));
+    const lv=level[keys[0]]??0;
+    const y=PAD+lv*LEVEL_H;
+    if(members.length===2){
+      const [a,b]=members;
+      posX[sid(a)]=centerX-nW-SPOUSE_GAP/2;
+      posX[sid(b)]=centerX+SPOUSE_GAP/2;
+      posY[sid(a)]=posY[sid(b)]=y;
+    } else {
+      posX[sid(members[0])]=centerX-nW/2;
+      posY[sid(members[0])]=y;
+    }
+    const children=uniqueChildren(members);
+    if(!children.length) return;
+    const childUnits=children.map(c=>coupleOf(c));
+    let totalW=0;
+    childUnits.forEach((cu,i)=>{
+      if(i) totalW += gapBetweenUnits(childUnits[i-1].members, cu.members);
+      totalW += unitW(cu.members,new Set(visited));
+    });
+    let curX=centerX-totalW/2;
+    childUnits.forEach((cu,i)=>{
+      if(i) curX += gapBetweenUnits(childUnits[i-1].members, cu.members);
+      const cw=unitW(cu.members,new Set(visited));
+      placeUnit(cu.members, curX+cw/2, new Set(visited));
+      curX+=cw;
+    });
+  }
+
+  const rootUnits=[];
+  const placedUnits=new Set();
+  couples.slice().sort((a,b)=>sortByBirthThenName(a.members[0],b.members[0])).forEach(cu=>{
+    const key=cu.members.map(sid).sort().join('-');
+    if(placedUnits.has(key)) return;
+    const isRoot=cu.members.every(m=>
+      (!m.padre_id||!idSet.has(String(m.padre_id)))&&
+      (!m.madre_id||!idSet.has(String(m.madre_id)))
+    );
+    if(isRoot){rootUnits.push(cu);placedUnits.add(key);}
+  });
+
+  let rootCX=PAD+nW/2;
+  rootUnits.forEach(ru=>{
+    const rw=unitW(ru.members);
+    placeUnit(ru.members, rootCX+rw/2);
+    rootCX+=rw+ROOT_GAP;
+  });
+
+  DB.slice().sort(sortByBirthThenName).forEach(p=>{
+    if(posX[sid(p)]!==undefined) return;
+    const lv=level[sid(p)]??0;
+    const maxX=Math.max(PAD+nW, ...Object.keys(posX).filter(k=>(level[k]??0)===lv).map(k=>posX[k]+nW));
+    posX[sid(p)]=maxX+70;
+    posY[sid(p)]=PAD+lv*LEVEL_H;
+  });
+
+  // No se compactan filas sueltas: mantener cada subárbol unido a sus padres.
+
+  const allX=DB.map(p=>posX[sid(p)]??PAD);
+  const allY=DB.map(p=>posY[sid(p)]??PAD);
+  const minX=Math.min(...allX)-PAD;
+  const maxXv=Math.max(...allX)+nW+PAD;
+  const maxYv=Math.max(...allY)+nH+PAD;
+  const vbW=Math.max(900,maxXv-minX);
+  const vbH=Math.max(560,maxYv+20);
+
+  let html=`<defs>
+    <filter id="ancestryShadow" x="-25%" y="-35%" width="150%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <linearGradient id="maleGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1b6ac6"/><stop offset="100%" stop-color="#103b74"/>
+    </linearGradient>
+    <linearGradient id="femaleGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d36b96"/><stop offset="100%" stop-color="#9c3f66"/>
+    </linearGradient>
+    <linearGradient id="unknownGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#a8896e"/><stop offset="100%" stop-color="#6b5744"/>
+    </linearGradient>
+    <clipPath id="avatarCircle"><circle cx="0" cy="0" r="22"/></clipPath>
+  </defs>`;
+
+  // líneas familiares estilo pedigree Ancestry
+  const drawnChildLine=new Set();
+  couples.forEach(parCouple=>{
+    const children=uniqueChildren(parCouple.members);
+    if(!children.length) return;
+    let ox;
+    if(parCouple.members.length===2){
+      const [a,b]=parCouple.members;
+      ox=((posX[sid(a)]??0)+nW/2+((posX[sid(b)]??0)+nW/2))/2;
+    } else {
+      const a=parCouple.members[0]; ox=(posX[sid(a)]??0)+nW/2;
+    }
+    const oy=(posY[sid(parCouple.members[0])]??0)+nH;
+    const childCenters=children.map(c=>(posX[sid(c)]??0)+nW/2).sort((a,b)=>a-b);
+    const childTopY=Math.min(...children.map(c=>posY[sid(c)]??(oy+LEVEL_H)));
+    const verticalGap=Math.max(96, childTopY-oy);
+    // Punto de distribución exactamente a media distancia: la bajada de los padres
+    // y la bajada a cada hijo quedan simétricas y largas.
+    const junctionY=oy + Math.round(verticalGap/2);
+    const lineColor='#FFFFFF';
+    const guideColor='#B8975A';
+    const mainStroke=3.45;
+    const goldStroke=1.18;
+    // Línea vertical principal: baja desde el padre/madre hacia la barra de hijos.
+    html+=`<path d="M${ox},${oy} V${junctionY}" stroke="${lineColor}" stroke-width="${mainStroke}" fill="none" opacity="0.98" stroke-linecap="square"/>`;
+    html+=`<path d="M${ox},${oy} V${junctionY}" stroke="${guideColor}" stroke-width="${goldStroke}" fill="none" opacity="0.98" stroke-linecap="square"/>`;
+    if(childCenters.length>1){
+      html+=`<path d="M${childCenters[0]},${junctionY} H${childCenters[childCenters.length-1]}" stroke="${lineColor}" stroke-width="${mainStroke}" fill="none" opacity="0.98" stroke-linecap="square"/>`;
+      html+=`<path d="M${childCenters[0]},${junctionY} H${childCenters[childCenters.length-1]}" stroke="${guideColor}" stroke-width="${goldStroke}" fill="none" opacity="0.98" stroke-linecap="square"/>`;
+    }
+    children.forEach(c=>{
+      const key=`${parCouple.members.map(sid).join('-')}|${sid(c)}`;
+      if(drawnChildLine.has(key)) return; drawnChildLine.add(key);
+      const tx=(posX[sid(c)]??0)+nW/2;
+      const ty=(posY[sid(c)]??0);
+      // La línea baja al centro del hijo/hija directo, no al centro de la pareja.
+      // Se extiende 2px dentro de la tarjeta para que visualmente siempre conecte.
+      html+=`<path d="M${tx},${junctionY} V${ty+2}" stroke="${lineColor}" stroke-width="${mainStroke}" fill="none" opacity="0.98" stroke-linecap="square"/>`;
+      html+=`<path d="M${tx},${junctionY} V${ty+2}" stroke="${guideColor}" stroke-width="${goldStroke}" fill="none" opacity="0.98" stroke-linecap="square"/>`;
+      html+=`<circle cx="${tx}" cy="${ty}" r="3.8" fill="#B8975A" stroke="#FFFFFF" stroke-width="1.2" opacity=".98"/>`;
+    });
+  });
+
+  // línea de cónyuges
+  const drawnC=new Set();
+  DB.forEach(p=>{
+    if(!p.conyuge_id||!idSet.has(String(p.conyuge_id))) return;
+    const key=[Math.min(Number(p.id),Number(p.conyuge_id)),Math.max(Number(p.id),Number(p.conyuge_id))].join('-');
+    if(drawnC.has(key)) return; drawnC.add(key);
+    const ax=posX[sid(p)]??0, bx=posX[String(p.conyuge_id)]??0;
+    const ay=posY[sid(p)]??0;
+    const x1=Math.min(ax,bx)+nW, x2=Math.max(ax,bx), y1=ay+nH/2;
+    const mx=(x1+x2)/2;
+    html+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y1}" stroke="#FFFFFF" stroke-width="2.7" opacity="0.92"/>
+      <circle cx="${mx}" cy="${y1}" r="13" fill="#061d34" stroke="#D4B87A" stroke-width="1.6"/>
+      <text x="${mx}" y="${y1+4}" text-anchor="middle" font-size="12" fill="#E9EDF5">⚭</text>`;
+  });
+
+  function svgEsc(v){
+    return String(v??'').replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  }
+  function wrapSvgLines(value, maxChars=23, maxLines=2){
+    const words=String(value||'').trim().split(/\s+/).filter(Boolean);
+    if(!words.length) return ['—'];
+    const lines=[]; let line='';
+    words.forEach(w=>{
+      const next=line ? line+' '+w : w;
+      if(next.length<=maxChars) line=next;
+      else {
+        if(line) lines.push(line);
+        line=w.length>maxChars ? w.slice(0,maxChars-1)+'…' : w;
+      }
+    });
+    if(line) lines.push(line);
+    if(lines.length>maxLines){
+      const clipped=lines.slice(0,maxLines);
+      clipped[maxLines-1]=clipped[maxLines-1].replace(/…$/,'');
+      if(clipped[maxLines-1].length>maxChars-1) clipped[maxLines-1]=clipped[maxLines-1].slice(0,maxChars-1);
+      clipped[maxLines-1]+='…';
+      return clipped;
+    }
+    return lines;
+  }
+
+  // tarjetas tipo Ancestry: azul para hombres, rosa para mujeres, dorado para no especificado
+  DB.forEach(p=>{
+    const x=posX[sid(p)]??0, y=posY[sid(p)]??0;
+    const g=generoPersona(p);
+    const grad=g==='F'?'femaleGrad':(g==='M'?'maleGrad':'unknownGrad');
+    const avatarFill=g==='F'?'#ffd4e5':(g==='M'?'#bcd9ff':'#f0e8d6');
+    const avatarInk=g==='F'?'#7b1d43':(g==='M'?'#082b58':'#4b3626');
+    const nombreLines=wrapSvgLines(p.nombre,17,2);
+    const nombreSvg=nombreLines.map((line,i)=>`<tspan x="${x+65}" dy="${i?14:0}">${svgEsc(line)}</tspan>`).join('');
+    const fechas=svgEsc(`${p.nacimiento||'—'}${p.fallecimiento?'–'+p.fallecimiento:''}`);
+    const dbIdx=DB.indexOf(p);
+    const hasFoto=!!p.foto_data;
+    const initials=svgEsc((p.nombre||'?').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase());
+    html+=`<g class="tree-person-card" data-dbidx="${dbIdx}" data-person-id="${p.id}" tabindex="0" style="cursor:pointer" onclick="seleccionarArbolPersona(event,${dbIdx})"
+      onmouseenter="mostrarTooltip(event,${p.id})" onmouseleave="ocultarTooltip()">
+      <title>${svgEsc(p.nombre||'')}</title>
+      <rect x="${x}" y="${y}" width="${nW}" height="${nH}" rx="7" fill="url(#${grad})" stroke="rgba(255,255,255,.88)" stroke-width="1.05" filter="url(#ancestryShadow)"/>
+      <rect x="${x+1}" y="${y+1}" width="${nW-2}" height="${nH-2}" rx="6" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1"/>
+      <circle cx="${x+31}" cy="${y+37}" r="24" fill="rgba(255,255,255,.18)"/>
+      <circle cx="${x+31}" cy="${y+37}" r="20" fill="${avatarFill}" opacity=".94"/>
+      ${hasFoto
+        ?`<clipPath id="treecp${sid(p)}"><circle cx="${x+31}" cy="${y+37}" r="20"/></clipPath>
+          <image href="${p.foto_data}" x="${x+11}" y="${y+17}" width="40" height="40" clip-path="url(#treecp${sid(p)})" preserveAspectRatio="xMidYMid slice"/>`
+        :`<text x="${x+31}" y="${y+43}" text-anchor="middle" font-family="Playfair Display,serif" font-size="13" font-weight="800" fill="${avatarInk}">${initials||simboloGenero(p)}</text>`
+      }
+      <text x="${x+65}" y="${y+22}" font-family="Lora,serif" font-size="12.2" font-weight="700" fill="#ffffff">${nombreSvg}</text>
+      <text x="${x+65}" y="${y+62}" font-family="Lora,serif" font-size="10.2" fill="rgba(255,255,255,.93)">${fechas}</text>
+      <text x="${x+nW-14}" y="${y+63}" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#ffffff" opacity=".95">${simboloGenero(p)}</text>
+    </g>`;
+  });
+
+  svg.innerHTML=html;
+  arbolNodePositions={};
+  DB.forEach(p=>{ arbolNodePositions[String(p.id)]={x:posX[sid(p)]??PAD, y:posY[sid(p)]??PAD, w:nW, h:nH}; });
+  actualizarListaBusquedaArbol();
+  arbolBaseViewBox={x:minX,y:0,w:vbW,h:vbH};
+  arbolCurrentViewBox={...arbolBaseViewBox};
+  applyArbolViewBox();
+  initArbolDragPan();
+  if(DB.length) actualizarPanelArbol(0);
+}
+
+let arbolBaseViewBox=null;
+let arbolCurrentViewBox=null;
+let arbolNodePositions={};
+
+function actualizarListaBusquedaArbol(){
+  const list=document.getElementById('arbol-search-list');
+  if(!list) return;
+  list.innerHTML=DB.slice().sort(sortByBirthThenName).map(p=>`<option value="${String(p.nombre||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}"></option>`).join('');
+}
+
+function buscarEnArbol(){
+  const inp=document.getElementById('arbol-search-input');
+  if(!inp) return;
+  const q=String(inp.value||'').trim().toLowerCase();
+  if(!q){ mostrarToast('Escribe un nombre para buscar.'); return; }
+  const exact=DB.find(p=>String(p.nombre||'').trim().toLowerCase()===q);
+  const match=exact || DB.find(p=>String(p.nombre||'').toLowerCase().includes(q));
+  if(!match){ mostrarToast('No encontré ese nombre en el árbol.'); return; }
+  const idx=DB.indexOf(match);
+  const pos=arbolNodePositions[String(match.id)];
+  if(!pos || !arbolCurrentViewBox){ mostrarToast('Abre o recarga la vista del árbol e intenta otra vez.'); return; }
+  const targetW=Math.max(520, arbolBaseViewBox ? arbolBaseViewBox.w*0.34 : 520);
+  const targetH=Math.max(360, arbolBaseViewBox ? arbolBaseViewBox.h*0.34 : 360);
+  arbolCurrentViewBox={
+    x:pos.x + pos.w/2 - targetW/2,
+    y:pos.y + pos.h/2 - targetH/2,
+    w:targetW,
+    h:targetH
+  };
+  applyArbolViewBox();
+  actualizarPanelArbol(idx);
+  document.querySelectorAll('#arbol-svg .tree-person-card.search-hit').forEach(el=>el.classList.remove('search-hit'));
+  const card=document.querySelector(`#arbol-svg .tree-person-card[data-person-id="${CSS.escape(String(match.id))}"]`);
+  if(card){
+    card.classList.add('search-hit');
+    setTimeout(()=>card.classList.remove('search-hit'),4200);
+  }
+}
+
+function applyArbolViewBox(){
+  const svg=document.getElementById('arbol-svg');
+  if(!svg||!arbolCurrentViewBox) return;
+  const v=arbolCurrentViewBox;
+  svg.setAttribute('viewBox',`${v.x} ${v.y} ${v.w} ${v.h}`);
+}
+function arbolZoom(factor){
+  if(!arbolCurrentViewBox) return;
+  const v=arbolCurrentViewBox;
+  const cx=v.x+v.w/2, cy=v.y+v.h/2;
+  v.w*=factor; v.h*=factor;
+  v.x=cx-v.w/2; v.y=cy-v.h/2;
+  applyArbolViewBox();
+}
+function arbolPan(dx,dy){
+  if(!arbolCurrentViewBox) return;
+  arbolCurrentViewBox.x+=dx; arbolCurrentViewBox.y+=dy;
+  applyArbolViewBox();
+}
+function arbolResetView(){
+  if(!arbolBaseViewBox) return;
+  arbolCurrentViewBox={...arbolBaseViewBox};
+  applyArbolViewBox();
+}
+
+let arbolDragState=null;
+let arbolJustDragged=false;
+let arbolDragReady=false;
+function initArbolDragPan(){
+  const svg=document.getElementById('arbol-svg');
+  if(!svg || svg.dataset.dragPanInstalled==='1') return;
+  svg.dataset.dragPanInstalled='1';
+
+  const activePointers = new Map();
+  let pinchState = null;
+  const dist = (a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+  const mid = (a,b)=>({x:(a.x+b.x)/2,y:(a.y+b.y)/2});
+
+  svg.addEventListener('pointerdown', (ev)=>{
+    if(!arbolCurrentViewBox) return;
+    // Left mouse button only, but allow touch/pen.
+    if(ev.pointerType==='mouse' && ev.button!==0) return;
+    activePointers.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+
+    if(activePointers.size===2){
+      const pts=[...activePointers.values()];
+      pinchState={
+        startDist:Math.max(dist(pts[0],pts[1]),1),
+        startMid:mid(pts[0],pts[1]),
+        base:{...arbolCurrentViewBox}
+      };
+      arbolDragState=null;
+    }else if(activePointers.size===1){
+      const downCard = ev.target && ev.target.closest ? ev.target.closest('.tree-person-card') : null;
+      arbolDragState={
+        pointerId:ev.pointerId,
+        startX:ev.clientX,
+        startY:ev.clientY,
+        base:{...arbolCurrentViewBox},
+        moved:false,
+        downTarget:ev.target,
+        downIdx:downCard ? Number(downCard.getAttribute('data-dbidx')) : NaN
+      };
+    }
+
+    svg.classList.add('dragging');
+    try{svg.setPointerCapture(ev.pointerId);}catch(e){}
+    ev.preventDefault();
+  });
+
+  svg.addEventListener('pointermove', (ev)=>{
+    if(!arbolCurrentViewBox) return;
+    if(activePointers.has(ev.pointerId)) activePointers.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+
+    if(activePointers.size>=2 && pinchState){
+      const rect=svg.getBoundingClientRect();
+      const pts=[...activePointers.values()].slice(0,2);
+      const currentDist=Math.max(dist(pts[0],pts[1]),1);
+      const currentMid=mid(pts[0],pts[1]);
+      // Suaviza el pinch: 0.38 hace el zoom con dedos mucho más lento.
+      const rawFactor=pinchState.startDist/currentDist;
+      const factor=Math.pow(rawFactor,0.09);
+      const base=pinchState.base;
+      const mx=(pinchState.startMid.x-rect.left)/Math.max(rect.width,1);
+      const my=(pinchState.startMid.y-rect.top)/Math.max(rect.height,1);
+      const worldX=base.x+mx*base.w;
+      const worldY=base.y+my*base.h;
+      arbolCurrentViewBox.w=base.w*factor;
+      arbolCurrentViewBox.h=base.h*factor;
+      const pinchMoveSlow=0.16;
+      arbolCurrentViewBox.x=worldX-mx*arbolCurrentViewBox.w - (currentMid.x-pinchState.startMid.x)*(base.w/Math.max(rect.width,1))*pinchMoveSlow;
+      arbolCurrentViewBox.y=worldY-my*arbolCurrentViewBox.h - (currentMid.y-pinchState.startMid.y)*(base.h/Math.max(rect.height,1))*pinchMoveSlow;
+      applyArbolViewBox();
+      arbolJustDragged=true;
+      return;
+    }
+
+    if(!arbolDragState) return;
+    const rect=svg.getBoundingClientRect();
+    const dx=ev.clientX-arbolDragState.startX;
+    const dy=ev.clientY-arbolDragState.startY;
+    if(Math.abs(dx)+Math.abs(dy)>4) arbolDragState.moved=true;
+    const touchSlow=1.0;
+    arbolCurrentViewBox.x=arbolDragState.base.x - dx*(arbolDragState.base.w/Math.max(rect.width,1))*touchSlow;
+    arbolCurrentViewBox.y=arbolDragState.base.y - dy*(arbolDragState.base.h/Math.max(rect.height,1))*touchSlow;
+    applyArbolViewBox();
+  });
+
+  function endDrag(ev){
+    activePointers.delete(ev.pointerId);
+    if(activePointers.size<2) pinchState=null;
+    if(!arbolDragState){
+      if(activePointers.size===0) svg.classList.remove('dragging');
+      return;
+    }
+    if(arbolDragState.moved){
+      arbolJustDragged=true;
+      setTimeout(()=>{arbolJustDragged=false;},100);
+    } else {
+      const idx = arbolDragState.downIdx;
+      if(Number.isFinite(idx)){
+        // Selección robusta en pointerup: funciona aunque el navegador no dispare click
+        // por el preventDefault usado para arrastrar el árbol.
+        ev.preventDefault();
+        ev.stopPropagation();
+        actualizarPanelArbol(idx);
+      }
+    }
+    try{svg.releasePointerCapture(arbolDragState.pointerId);}catch(e){}
+    arbolDragState=null;
+    if(activePointers.size===0) svg.classList.remove('dragging');
+  }
+  svg.addEventListener('pointerup', endDrag);
+  svg.addEventListener('pointercancel', endDrag);
+  svg.addEventListener('pointerleave', endDrag);
+
+  svg.addEventListener('click', (ev)=>{
+    if(arbolJustDragged){
+      ev.preventDefault();
+      ev.stopPropagation();
+      ev.stopImmediatePropagation();
+    }
+  }, true);
+
+  // Respaldo robusto para selección: si el onclick inline no corre por
+  // alguna diferencia del navegador/SVG, este listener abre la columna derecha.
+  svg.addEventListener('click', (ev)=>{
+    if(arbolJustDragged) return;
+    seleccionarArbolPorElemento(ev.target);
+  });
+
+  svg.addEventListener('keydown', (ev)=>{
+    if(ev.key !== 'Enter' && ev.key !== ' ') return;
+    const target = ev.target && ev.target.closest ? ev.target.closest('.tree-person-card') : null;
+    if(!target) return;
+    ev.preventDefault();
+    const idx = Number(target.getAttribute('data-dbidx'));
+    if(Number.isFinite(idx)) actualizarPanelArbol(idx);
+  });
+
+  svg.addEventListener('wheel', (ev)=>{
+    if(!arbolCurrentViewBox) return;
+    ev.preventDefault();
+    const rect=svg.getBoundingClientRect();
+    const mx=(ev.clientX-rect.left)/Math.max(rect.width,1);
+    const my=(ev.clientY-rect.top)/Math.max(rect.height,1);
+    const v=arbolCurrentViewBox;
+    const worldX=v.x+mx*v.w;
+    const worldY=v.y+my*v.h;
+    // Zoom más lento y controlado, especialmente en touchpad/pinch (ctrlKey).
+    const factor = ev.ctrlKey
+      ? (ev.deltaY < 0 ? 0.997 : 1.003)
+      : (ev.deltaY < 0 ? 0.982 : 1.018);
+    v.w*=factor; v.h*=factor;
+    v.x=worldX-mx*v.w;
+    v.y=worldY-my*v.h;
+    applyArbolViewBox();
+  }, {passive:false});
+}
+
+function abrirModalDesdeArbol(dbIdx){
+  fichasFiltradas=[...DB];
+  goPage('fichas');
+  renderFichas();
+  setTimeout(()=>abrirModal(dbIdx),100);
+}
+
+function mostrarTooltip(e,id){
+  const p=DB.find(x=>x.id===id);if(!p)return;
+  const t=document.getElementById('tooltip');
+  t.innerHTML=`<h4>${p.nombre}</h4>${p.oficio||''}${p.nacimiento?'<br>'+p.nacimiento:''}${p.conyuge?'<br>⚭ '+p.conyuge:''}`;
+  t.style.display='block';t.style.left=(e.clientX+12)+'px';t.style.top=(e.clientY-8)+'px';
+}
+function ocultarTooltip(){document.getElementById('tooltip').style.display='none';}
+
+// Sincroniza relaciones recíprocas: si A es cónyuge de B, B queda como cónyuge de A
+function sincronizarRelaciones(p){
+  // Cónyuge recíproco
+  if(p.conyuge_id){
+    const conj = DB.find(x=>String(x.id)===String(p.conyuge_id));
+    if(conj){
+      if(!conj.conyuge_id) conj.conyuge_id = p.id;
+      if(!conj.conyuge)    conj.conyuge    = p.nombre;
+    }
+  }
+  // Hermano: hereda padre/madre del hermano si esta persona no los tiene
+  if(p.hermano_id){
+    const herm = DB.find(x=>String(x.id)===String(p.hermano_id));
+    if(herm){
+      if(!p.padre_id && herm.padre_id) p.padre_id = herm.padre_id;
+      if(!p.madre_id && herm.madre_id) p.madre_id = herm.madre_id;
+    }
+  }
+}
+
+function editarFichaActual(){
+  const p=fichasFiltradas[modalIdx];
+  if(!p) return;
+  cerrarModalBtn();
+  abrirFormEditar(p.id);
+}
+
+// ══════════════════════════════════════
+//  ADMIN
+// ══════════════════════════════════════
+function nombreOrdenAdmin(nombre){
+  // Ordena principalmente por apellido Illingworth cuando existe; si no, usa el nombre completo.
+  const n = String(nombre || '').trim().replace(/\s+/g,' ');
+  const parts = n.split(' ');
+  const idxIll = parts.findIndex(x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'') === 'illingworth');
+  if(idxIll >= 0){
+    const apellido = parts.slice(idxIll).join(' ');
+    const nombres = parts.slice(0, idxIll).join(' ');
+    return `${apellido} ${nombres}`.trim();
+  }
+  return n;
+}
+
+function compararAdmin(a,b){
+  return nombreOrdenAdmin(a.nombre).localeCompare(
+    nombreOrdenAdmin(b.nombre),
+    'es',
+    {sensitivity:'base', numeric:true}
+  );
+}
+
+function renderAdmin(){
+  const list=document.getElementById('admin-list');
+  const count=document.getElementById('admin-count');
+  const q=(document.getElementById('admin-search')?.value || '').trim().toLowerCase();
+  if(!DB.length){
+    if(count) count.textContent='0 personas';
+    list.innerHTML='<div style="padding:40px;text-align:center;color:var(--sepia2);font-family:Playfair Display,serif;">No hay personas registradas. Agrega la primera.</div>';
+    return;
+  }
+  const rows = DB
+    .filter(p=>{
+      if(!q) return true;
+      const texto = [p.nombre,p.lugar,p.oficio,p.gen,p.nac,p.fall,p.genero].join(' ').toLowerCase();
+      return texto.includes(q);
+    })
+    .slice()
+    .sort(compararAdmin);
+  if(count) count.textContent = `${rows.length} de ${DB.length} personas`;
+  if(!rows.length){
+    list.innerHTML='<div style="padding:32px;text-align:center;color:var(--sepia2);font-family:Playfair Display,serif;">No se encontraron personas con esa búsqueda.</div>';
+    return;
+  }
+  list.innerHTML=rows.map(p=>`
+    <div class="admin-row">
+      <span class="admin-row-num">№${String(p.id).padStart(3,'0')}</span>
+      <span class="admin-row-name">${p.nombre}</span>
+      <span class="admin-row-gen" style="color:${GEN_COLORS[p.gen]||'#8B6347'}">Gen. ${p.gen}</span>
+      <span style="font-size:12px;color:var(--sepia2);flex:1;">${p.lugar||''}</span>
+      <div class="admin-row-btns">
+        <button class="btn-edit" onclick="abrirFormEditar(${p.id})">Editar</button>
+        <button class="btn-del" onclick="eliminarPersona(${p.id})">Eliminar</button>
+      </div>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════
+//  FORM
+// ══════════════════════════════════════
+let editId=null;
+
+function abrirFormNuevo(){
+  editId=null;
+  document.getElementById('form-title').textContent='Nueva Persona';
+  limpiarForm();
+  poblarSelectsPadres(null);
+  document.getElementById('form-overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function abrirFormEditar(id){
+  const p=DB.find(x=>x.id===id);if(!p)return;
+  editId=id;
+  document.getElementById('form-title').textContent='Editar Persona';
+  document.getElementById('f-id').value=id;
+  document.getElementById('f-nombre').value=p.nombre||'';
+  document.getElementById('f-gen').value=p.gen||'';
+  const generoEl=document.getElementById('f-genero'); if(generoEl) generoEl.value=p.genero||p.sexo||'';
+  document.getElementById('f-nac').value=p.nacimiento||'';
+  document.getElementById('f-fall').value=p.fallecimiento||'';
+  document.getElementById('f-lugar').value=p.lugar||'';
+  document.getElementById('f-oficio').value=p.oficio||'';
+  document.getElementById('f-conyuge').value=p.conyuge||'';
+  document.getElementById('f-transcript').value=p.transcript||'';
+  document.getElementById('f-bio').value=p.bio||'';
+  document.getElementById('f-curiosos').value=p.curiosos||'';
+  document.getElementById('f-foto-data').value=p.foto_data||'';
+  document.getElementById('f-acta-data').value=p.acta_data||'';
+  if(p.foto_data){const img=document.getElementById('prev-foto');img.src=p.foto_data;img.style.display='block';}
+  if(p.acta_data){const img=document.getElementById('prev-acta');img.src=p.acta_data;img.style.display='block';}
+  contarPalabras(document.getElementById('f-bio'),'bio-counter');
+  poblarSelectsPadres(id);
+  setTimeout(()=>{
+    document.getElementById('f-padre').value=p.padre_id||'';
+    document.getElementById('f-madre').value=p.madre_id||'';
+    document.getElementById('f-conyuge-id').value=p.conyuge_id||'';
+    document.getElementById('f-hermano-id').value=p.hermano_id||'';
+  },50);
+  document.getElementById('form-overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function poblarSelectsPadres(excludeId){
+  const opts=DB.filter(p=>p.id!=excludeId)
+    .map(p=>`<option value="${p.id}">${p.nombre} (Gen. ${p.gen})</option>`).join('');
+  ['f-padre','f-madre','f-conyuge-id','f-hermano-id'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el) el.innerHTML='<option value="">Sin registrar</option>'+opts;
+  });
+}
+
+function limpiarForm(){
+  ['f-nombre','f-gen','f-genero','f-nac','f-fall','f-lugar','f-oficio','f-conyuge',
+   'f-transcript','f-bio','f-curiosos','f-foto-data','f-acta-data','f-id'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el) el.value='';
+  });
+  ['f-padre','f-madre','f-conyuge-id','f-hermano-id'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el) el.value='';
+  });
+  ['prev-foto','prev-acta'].forEach(id=>{
+    const img=document.getElementById(id);
+    if(img){img.src='';img.style.display='none';}
+  });
+  document.getElementById('bio-counter').textContent='0 / 500 palabras';
+}
+
+function cerrarForm(){
+  document.getElementById('form-overlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+function cerrarFormOverlay(e){if(e.target===document.getElementById('form-overlay')) cerrarForm();}
+
+function guardarPersona(){
+  const nombre=document.getElementById('f-nombre').value.trim();
+  const gen=document.getElementById('f-gen').value;
+  if(!nombre){mostrarToast('⚠ El nombre es obligatorio.');return;}
+  if(!gen){mostrarToast('⚠ Selecciona una generación.');return;}
+
+  const bio=document.getElementById('f-bio').value.trim();
+  const palabras=bio.split(/\s+/).filter(Boolean).length;
+  if(palabras>500){mostrarToast('⚠ La biografía excede 500 palabras.');return;}
+
+  if(editId){
+    const p=DB.find(x=>x.id===editId);
+    const datos=campos();
+    Object.assign(p,datos);
+    sincronizarRelaciones(p);
+    autoRepararRelaciones({save:false});
+    guardarDatos(DB);
+    mostrarToast('✓ Persona actualizada correctamente.');
+  } else {
+    const datos=campos();
+    const idArchivado=buscarIdArchivadoPorNombre(datos.nombre);
+    const maxId=DB.length?Math.max(...DB.map(x=>Number(x.id)||0)):0;
+    const nueva={id:idArchivado||maxId+1,...datos};
+    DB.push(nueva);
+    sincronizarRelaciones(nueva);
+    autoRepararRelaciones({save:false});
+    guardarDatos(DB);
+    mostrarToast(idArchivado?'✓ Persona restaurada y relaciones recuperadas.':'✓ Persona agregada al archivo.');
+  }
+  cerrarForm();
+  renderAdmin();
+  actualizarStats();
+}
+
+function campos(){
+  // Auto-rellenar nombre cónyuge desde el select si está seleccionado
+  const conjId = document.getElementById('f-conyuge-id').value;
+  let conjNombre = document.getElementById('f-conyuge').value.trim();
+  if(conjId && !conjNombre){
+    const conjObj = DB.find(x=>String(x.id)===String(conjId));
+    if(conjObj) conjNombre = conjObj.nombre;
+  }
+  return{
+    nombre:document.getElementById('f-nombre').value.trim(),
+    gen:document.getElementById('f-gen').value,
+    genero:(document.getElementById('f-genero')?.value||''),
+    nacimiento:document.getElementById('f-nac').value.trim(),
+    fallecimiento:document.getElementById('f-fall').value.trim(),
+    lugar:document.getElementById('f-lugar').value.trim(),
+    oficio:document.getElementById('f-oficio').value.trim(),
+    conyuge:conjNombre,
+    conyuge_id:conjId||'',
+    hermano_id:document.getElementById('f-hermano-id').value||'',
+    padre_id:document.getElementById('f-padre').value||'',
+    madre_id:document.getElementById('f-madre').value||'',
+    transcript:document.getElementById('f-transcript').value.trim(),
+    bio:document.getElementById('f-bio').value.trim(),
+    curiosos:document.getElementById('f-curiosos').value.trim(),
+    foto:'',acta:'',
+    foto_data:document.getElementById('f-foto-data').value,
+    acta_data:document.getElementById('f-acta-data').value,
+  };
+}
+
+// Cuando se selecciona cónyuge del dropdown, auto-llenar el campo de texto
+document.addEventListener('DOMContentLoaded',()=>{
+  autoRepararRelaciones({save:true});
+  initLibro();
+  const treeSvg = document.getElementById('arbol-svg');
+  if(treeSvg){
+    treeSvg.addEventListener('wheel', function(e){
+      if(!arbolCurrentViewBox) return;
+      e.preventDefault();
+      arbolZoom(e.deltaY < 0 ? 0.90 : 1.10);
+    }, {passive:false});
+  }
+  const selConj = document.getElementById('f-conyuge-id');
+  if(selConj) selConj.addEventListener('change', function(){
+    const p = DB.find(x=>String(x.id)===this.value);
+    const txt = document.getElementById('f-conyuge');
+    if(p && txt && !txt.value) txt.value = p.nombre;
+  });
+});
+
+function eliminarPersona(id){
+  if(!confirm('¿Eliminar esta persona del archivo? Esta acción no se puede deshacer.')) return;
+  const eliminado=DB.find(x=>String(x.id)===String(id));
+  archivarPersonaEliminada(eliminado);
+  DB=DB.filter(x=>String(x.id)!==String(id));
+  // No borramos las referencias de hijos/cónyuges: quedan como anclas temporales.
+  // Si la persona se agrega de nuevo con el mismo nombre, recuperará su ID y el árbol se restaurará.
+  autoRepararRelaciones({save:false});
+  guardarDatos(DB);
+  renderAdmin();
+  if(document.getElementById('page-arbol')?.classList.contains('active')) renderArbol();
+  actualizarStats();
+  mostrarToast('Registro eliminado. El árbol quedó preparado para restaurarse si lo agregas de nuevo.');
+}
+
+// ══════════════════════════════════════
+//  IMÁGENES
+// ══════════════════════════════════════
+// ── Compresión de imágenes antes de guardar ──
+// Reduce a máx 900px y calidad 0.75 — se ve bien, pesa ~100-200KB en lugar de 3MB
+function previewImg(input, previewId, dataId){
+  const file = input.files[0];
+  if(!file) return;
+
+  const reader = new FileReader();
+  reader.onload = e => {
+    const original = new Image();
+    original.onload = () => {
+      // Calcular nuevas dimensiones manteniendo proporción
+      const MAX = 900;
+      let w = original.width, h = original.height;
+      if(w > MAX || h > MAX){
+        if(w > h){ h = Math.round(h * MAX/w); w = MAX; }
+        else      { w = Math.round(w * MAX/h); h = MAX; }
+      }
+      // Dibujar en canvas y comprimir
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(original, 0, 0, w, h);
+      const compressed = canvas.toDataURL('image/jpeg', 0.75);
+
+      // Mostrar preview
+      const img = document.getElementById(previewId);
+      img.src = compressed;
+      img.style.display = 'block';
+
+      // Guardar comprimida
+      document.getElementById(dataId).value = compressed;
+    };
+    original.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+// ══════════════════════════════════════
+//  EXPORT / IMPORT
+// ══════════════════════════════════════
+function exportarDatos(){
+  const blob=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='illingworth_backup_'+new Date().toISOString().split('T')[0]+'.json';
+  a.click();
+  mostrarToast('✓ Respaldo exportado correctamente.');
+}
+
+function importarDatos(e){
+  const file=e.target.files[0];if(!file) return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    try{
+      const data=JSON.parse(ev.target.result);
+      if(!Array.isArray(data)) throw new Error();
+      if(!confirm(`Importar ${data.length} registros? Los datos actuales serán reemplazados.`)) return;
+      DB=data;
+      guardarDatos(DB);
+      renderAdmin();
+      actualizarStats();
+      mostrarToast('✓ Datos importados correctamente.');
+    }catch{mostrarToast('⚠ Archivo no válido.');}
+  };
+  reader.readAsText(file);
+}
+
+// ══════════════════════════════════════
+//  UTILIDADES
+// ══════════════════════════════════════
+function contarPalabras(el, counterId){
+  const palabras=el.value.trim().split(/\s+/).filter(Boolean).length;
+  const c=document.getElementById(counterId);
+  if(c){
+    c.textContent=`${palabras} / 500 palabras`;
+    c.style.color=palabras>500?'#c0392b':'var(--sepia2)';
+  }
+}
+
+function mostrarToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),3000);
+}
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){cerrarModalBtn();cerrarForm();cerrarLightbox();cerrarDialogoCanva();}
+  if(document.getElementById('modal-overlay').classList.contains('open')){
+    if(e.key==='ArrowRight') navModal(1);
+    if(e.key==='ArrowLeft')  navModal(-1);
+  }
+});
+
+
+// ══════════════════════════════════════
+//  IMPRIMIR FICHA
+// ══════════════════════════════════════
+function imprimirFicha(){
+  const p = fichasFiltradas[modalIdx];
+  if(!p) return;
+  const padreObj = p.padre_id ? DB.find(x=>x.id==p.padre_id) : null;
+  const madreObj = p.madre_id ? DB.find(x=>x.id==p.madre_id) : null;
+  const hijos = DB.filter(x=>x.padre_id==p.id||x.madre_id==p.id).sort(sortByBirthThenName);
+  const colorGen = GEN_COLORS[p.gen]||'#B8975A';
+
+  const fotoHtml = p.foto_data
+    ? `<img class="print-avatar" src="${p.foto_data}" alt="${p.nombre}">`
+    : `<div class="print-avatar-ph">${emoji(p.nombre)}</div>`;
+
+  const docHtml = p.acta_data
+    ? `<img class="print-doc-img" src="${p.acta_data}" alt="Documento histórico">`
+    : `<p style="font-size:11px;color:#A8896E;font-style:italic;">Sin imagen del documento cargada.</p>`;
+
+  const bioHtml = p.bio
+    ? p.bio.split('\n').map(l=>l.trim()?`<p>${l}</p>`:'').join('')
+    : '<p style="color:#A8896E;font-style:italic;">Sin biografía registrada.</p>';
+
+  document.getElementById('print-area').innerHTML = `
+    <div class="print-ficha">
+      <div class="print-header">
+        <div class="print-avatar-wrap">${fotoHtml}</div>
+        <div style="flex:1">
+          <div class="print-title">${p.nombre}</div>
+          <div class="print-gen" style="color:${colorGen}">Generación ${p.gen} · ${GEN_LABEL[p.gen]||''}</div>
+          <div class="print-meta">
+            <div class="print-meta-item"><span class="print-meta-lbl">Nacimiento</span><span class="print-meta-val">${p.nacimiento||'—'}</span></div>
+            ${p.fallecimiento?`<div class="print-meta-item"><span class="print-meta-lbl">Fallecimiento</span><span class="print-meta-val">${p.fallecimiento}</span></div>`:''}
+            <div class="print-meta-item"><span class="print-meta-lbl">Lugar</span><span class="print-meta-val">${p.lugar||'—'}</span></div>
+            <div class="print-meta-item"><span class="print-meta-lbl">Oficio</span><span class="print-meta-val">${p.oficio||'—'}</span></div>
+            ${p.conyuge?`<div class="print-meta-item"><span class="print-meta-lbl">Cónyuge</span><span class="print-meta-val">${p.conyuge}</span></div>`:''}
+            ${padreObj?`<div class="print-meta-item"><span class="print-meta-lbl">Padre</span><span class="print-meta-val">${padreObj.nombre}</span></div>`:''}
+            ${madreObj?`<div class="print-meta-item"><span class="print-meta-lbl">Madre</span><span class="print-meta-val">${madreObj.nombre}</span></div>`:''}
+            ${hijos.length?`<div class="print-meta-item" style="grid-column:1/-1"><span class="print-meta-lbl">Hijos</span><span class="print-meta-val">${hijos.map(h=>h.nombre).join(' · ')}</span></div>`:''}
+          </div>
+        </div>
+      </div>
+      ${p.bio?`<div class="print-section"><div class="print-section-title">Biografía</div><div class="print-text">${bioHtml}</div></div>`:''}
+      ${p.curiosos?`<div class="print-section"><div class="print-section-title">Datos Curiosos</div><div class="print-text">${p.curiosos}</div></div>`:''}
+      ${p.transcript?`<div class="print-section"><div class="print-section-title">Transcripción del Documento</div><div class="print-text" style="font-family:'IM Fell English',serif;font-size:12px;">${p.transcript}</div></div>`:''}
+      <div class="print-section"><div class="print-section-title">Documento de Archivo</div>${docHtml}</div>
+      <div class="print-footer">Genealogía Familia Illingworth · Ficha № ${String(p.id).padStart(3,'0')} · ${new Date().toLocaleDateString('es-MX',{year:'numeric',month:'long',day:'numeric'})}</div>
+    </div>`;
+
+  window.print();
+}
+
+// ══════════════════════════════════════
+//  LIBRO — visor embed
+// ══════════════════════════════════════
+function initLibro(){
+  // El libro queda permanente en el visor. No depende de enlaces guardados localmente.
+  const CANVA_DEFAULT = 'https://www.canva.com/design/DAHLSDvOqcc/zDQ-WYNMxCZCW5g2FGNILw/view?embed';
+  const empty = document.getElementById('libro-empty');
+  const wrap = document.getElementById('libro-flip-wrap');
+  const fs = document.getElementById('btn-libro-fs');
+  const iframe = document.getElementById('libro-iframe');
+  if(empty) empty.style.display='none';
+  if(wrap) wrap.style.display='flex';
+  if(fs) fs.style.display='inline-block';
+  if(iframe && iframe.src !== CANVA_DEFAULT) iframe.src = CANVA_DEFAULT;
+}
+
+function abrirDialogoCanva(){
+  document.getElementById('canva-dialog').style.display='flex';
+  setTimeout(()=>document.getElementById('canva-url-input').focus(),100);
+}
+
+function cerrarDialogoCanva(){
+  document.getElementById('canva-dialog').style.display='none';
+}
+
+function cargarUrlCanva(){
+  const url = document.getElementById('canva-url-input').value.trim();
+  if(!url){ mostrarToast('⚠ Pega una URL válida.'); return; }
+  localStorage.setItem('illingworth_libro_url', url);
+  cargarUrlEnIframe(url);
+  cerrarDialogoCanva();
+}
+
+function cargarUrlEnIframe(url){
+  document.getElementById('libro-iframe').src = url;
+  document.getElementById('libro-flip-wrap').style.display='flex';
+  document.getElementById('libro-empty').style.display='none';
+  document.getElementById('btn-libro-fs').style.display='inline-block';
+}
+
+// Navegación del libro via postMessage a Canva iframe
+// Canva no expone una API de navegación pública, así que usamos
+// el enfoque de foco + teclas, que funciona cuando el iframe tiene foco.
+let libroPaginaAprox = 1;
+function navLibro(dir){
+  const iframe = document.getElementById('libro-iframe');
+  if(!iframe) return;
+  const keyMap = {
+    inicio:    {key:'Home',       code:'Home',       keyCode:36, page:1},
+    final:     {key:'End',        code:'End',        keyCode:35, page:999},
+    anterior:  {key:'ArrowLeft',  code:'ArrowLeft',  keyCode:37, delta:-1},
+    siguiente: {key:'ArrowRight', code:'ArrowRight', keyCode:39, delta:1},
+  };
+  const k = keyMap[dir]; if(!k) return;
+
+  if(k.page) libroPaginaAprox = k.page;
+  if(k.delta) libroPaginaAprox = Math.max(1, Math.min(999, libroPaginaAprox + k.delta));
+
+  // Primer método: mandar eventos de navegación al iframe de Canva.
+  // Canva conserva sus propios controles; estos botones funcionan como accesos externos.
+  try{
+    iframe.focus();
+    iframe.contentWindow?.focus?.();
+    iframe.contentWindow?.postMessage({type:'keydown', key:k.key, code:k.code, keyCode:k.keyCode, which:k.keyCode}, '*');
+    iframe.contentWindow?.postMessage({event:'keydown', key:k.key, code:k.code, keyCode:k.keyCode, which:k.keyCode}, '*');
+    iframe.contentWindow?.postMessage({type:'canva:viewer:navigate', direction:dir, page:libroPaginaAprox}, '*');
+  }catch(e){}
+
+  // Segundo método: algunos embeds aceptan el parámetro page; lo dejamos como respaldo suave.
+  // No se recarga en cada clic para evitar parpadeos; solo se mantiene la página aproximada.
+  mostrarToast(dir==='inicio' ? 'Libro: inicio' : dir==='final' ? 'Libro: final' : dir==='anterior' ? 'Libro: anterior' : 'Libro: siguiente');
+}
+
+function fullscreenLibro(){
+  const el = document.getElementById('libro-flip-wrap');
+  if(!document.fullscreenElement) el.requestFullscreen().catch(()=>{});
+  else document.exitFullscreen();
+}
+
+function cambiarLibro(){
+  const url = document.getElementById('canva-url-input').value.trim();
+  if(url){
+    localStorage.setItem('illingworth_libro_url', url);
+    document.getElementById('libro-iframe').src = url;
+    cerrarDialogoCanva();
+    mostrarToast('✓ Enlace actualizado.');
+  } else {
+    // Restaurar URL original de Canva
+    const CANVA_DEFAULT = 'https://www.canva.com/design/DAHLSDvOqcc/zDQ-WYNMxCZCW5g2FGNILw/view?embed';
+    localStorage.removeItem('illingworth_libro_url');
+    document.getElementById('libro-iframe').src = CANVA_DEFAULT;
+    mostrarToast('✓ Libro restaurado.');
+  }
+}
+
+actualizarStats();
+</script>
+</body>
+</html>
